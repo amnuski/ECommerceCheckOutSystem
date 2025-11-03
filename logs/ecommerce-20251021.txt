@@ -1,0 +1,1449 @@
+2025-10-21 08:32:10.911 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:32:10.999 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:32:11.027 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ECommerceDB_EFMigrationsLock', 259200)
+2025-10-21 08:32:11.091 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:32:11.109 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ECommerceDB' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 08:32:11.116 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 08:32:11.125 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 08:32:11.129 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ECommerceDB_EFMigrationsLock')
+2025-10-21 08:32:11.149 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 08:32:11.252 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 08:32:11.258 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 08:32:11.261 +05:30 [INF] Hosting environment: Development
+2025-10-21 08:32:11.262 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 08:32:13.815 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-10-21 08:32:13.929 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-21 08:32:13.970 +05:30 [INF] HTTP GET / responded 404 in 41.3086 ms
+2025-10-21 08:32:13.993 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 404 0 null 180.1735ms
+2025-10-21 08:32:14.005 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5070/, Response status code: 404
+2025-10-21 08:32:17.845 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar - null null
+2025-10-21 08:32:17.871 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 08:32:17.884 +05:30 [INF] Executing RedirectResult, redirecting to scalar/.
+2025-10-21 08:32:17.887 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 08:32:17.890 +05:30 [INF] HTTP GET /scalar responded 302 in 31.6191 ms
+2025-10-21 08:32:17.895 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar - 302 0 null 50.5113ms
+2025-10-21 08:32:17.902 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-10-21 08:32:17.914 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 08:32:18.023 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-10-21 08:32:18.027 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 08:32:18.029 +05:30 [INF] HTTP GET /scalar/ responded 200 in 118.0452 ms
+2025-10-21 08:32:18.032 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 130.6931ms
+2025-10-21 08:32:18.053 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-10-21 08:32:18.053 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-10-21 08:32:18.061 +05:30 [INF] CORS policy execution successful.
+2025-10-21 08:32:18.065 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 08:32:18.066 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 08:32:18.077 +05:30 [INF] Sending file with download name ''.
+2025-10-21 08:32:18.077 +05:30 [INF] Sending file with download name ''.
+2025-10-21 08:32:18.087 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 08:32:18.090 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 30.8913 ms
+2025-10-21 08:32:18.097 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 43.3554ms
+2025-10-21 08:32:18.112 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-10-21 08:32:18.117 +05:30 [INF] CORS policy execution successful.
+2025-10-21 08:32:18.119 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 08:32:18.121 +05:30 [INF] Sending file with download name ''.
+2025-10-21 08:32:18.125 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 08:32:18.127 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 9.6478 ms
+2025-10-21 08:32:18.131 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 18.219ms
+2025-10-21 08:32:18.133 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 08:32:18.139 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 74.3377 ms
+2025-10-21 08:32:18.144 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 90.3817ms
+2025-10-21 08:32:18.495 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 08:32:18.612 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 116.5838ms
+2025-10-21 08:32:18.613 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 08:32:18.629 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 16.3079ms
+2025-10-21 08:32:31.856 +05:30 [INF] Application is shutting down...
+2025-10-21 08:42:03.568 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:42:03.774 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:42:03.832 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ECommerceDB_EFMigrationsLock', 259200)
+2025-10-21 08:42:03.926 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:42:03.957 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ECommerceDB' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 08:42:03.977 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 08:42:03.999 +05:30 [INF] Applying migration '20251021031134_FixedSeedDates'.
+2025-10-21 08:42:04.058 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+UPDATE `Products` SET `CreatedAt` = TIMESTAMP '2025-10-21 03:11:33'
+WHERE `Id` = 1;
+SELECT ROW_COUNT();
+2025-10-21 08:42:04.062 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+UPDATE `Products` SET `CreatedAt` = TIMESTAMP '2025-10-21 03:11:33'
+WHERE `Id` = 2;
+SELECT ROW_COUNT();
+2025-10-21 08:42:04.066 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+UPDATE `Products` SET `CreatedAt` = TIMESTAMP '2025-10-21 03:11:33'
+WHERE `Id` = 3;
+SELECT ROW_COUNT();
+2025-10-21 08:42:04.071 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+UPDATE `Products` SET `CreatedAt` = TIMESTAMP '2025-10-21 03:11:33'
+WHERE `Id` = 4;
+SELECT ROW_COUNT();
+2025-10-21 08:42:04.078 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20251021031134_FixedSeedDates', '9.0.10');
+2025-10-21 08:42:04.090 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ECommerceDB_EFMigrationsLock')
+2025-10-21 08:44:03.888 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:44:03.982 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:44:04.008 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ECommerceDB_EFMigrationsLock', 259200)
+2025-10-21 08:44:04.077 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:44:04.094 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ECommerceDB' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 08:44:04.107 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 08:44:04.118 +05:30 [INF] Applying migration '20251021031238_FixedSeedDates'.
+2025-10-21 08:44:04.164 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2025-10-21 08:44:04.173 +05:30 [ERR] Failed executing DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Products` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Price` decimal(18,2) NOT NULL,
+    `Stock` int NOT NULL,
+    `ImageUrl` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Products` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:46:43.327 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:46:43.421 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:46:43.447 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ECommerceDB_EFMigrationsLock', 259200)
+2025-10-21 08:46:43.520 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:46:43.536 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ECommerceDB' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 08:46:43.545 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 08:46:43.559 +05:30 [INF] Applying migration '20251021031634_InitialCreate'.
+2025-10-21 08:46:43.599 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2025-10-21 08:46:43.605 +05:30 [ERR] Failed executing DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Products` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Price` decimal(18,2) NOT NULL,
+    `Stock` int NOT NULL,
+    `ImageUrl` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Products` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:48:23.517 +05:30 [ERR] Failed executing DbCommand (32,005ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP DATABASE `ECommerceDB`;
+2025-10-21 08:51:17.102 +05:30 [ERR] Failed executing DbCommand (27,767ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP DATABASE `ecommerce_db`;
+2025-10-21 08:52:54.009 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:52:54.116 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:52:54.142 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 08:52:54.221 +05:30 [ERR] Failed executing DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:53:29.984 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:53:30.079 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:53:30.104 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 08:53:30.179 +05:30 [ERR] Failed executing DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:53:50.689 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:53:50.854 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:53:50.892 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 08:53:50.982 +05:30 [ERR] Failed executing DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:54:32.036 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:54:32.154 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `ecommerce_db`;
+2025-10-21 08:54:32.185 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:54:32.192 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 08:54:32.330 +05:30 [ERR] Failed executing DbCommand (76ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:56:53.185 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:56:53.303 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:56:53.336 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 08:56:53.431 +05:30 [ERR] Failed executing DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 08:57:32.218 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 08:57:32.312 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 08:57:32.336 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 08:57:32.571 +05:30 [ERR] Failed executing DbCommand (167ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:03:26.152 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 09:03:26.247 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:03:26.274 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 09:03:26.355 +05:30 [ERR] Failed executing DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:04:50.879 +05:30 [INF] Executed DbCommand (44ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommerce_db' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:05:52.093 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 09:05:52.207 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:05:52.236 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommerce_db_EFMigrationsLock', 259200)
+2025-10-21 09:05:52.339 +05:30 [ERR] Failed executing DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:07:16.479 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 09:07:16.608 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `ecommercedb`;
+2025-10-21 09:07:16.633 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:07:16.639 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:07:16.711 +05:30 [ERR] Failed executing DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:08:07.049 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 09:08:07.179 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `ecommercedb`;
+2025-10-21 09:08:07.207 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:08:07.216 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:08:07.310 +05:30 [ERR] Failed executing DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:11:13.802 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 09:11:13.897 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:11:13.922 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:11:14.009 +05:30 [ERR] Failed executing DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:13:14.562 +05:30 [INF] Executed DbCommand (72ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP DATABASE `ecommercedb`;
+2025-10-21 09:13:31.701 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 09:13:31.845 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `ecommercedb`;
+2025-10-21 09:13:31.874 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:13:31.882 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:13:31.972 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:13:31.986 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:13:31.997 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:13:32.008 +05:30 [INF] Applying migration '20251021034323_InitialCreate'.
+2025-10-21 09:13:32.059 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2025-10-21 09:13:32.072 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Products` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Price` decimal(18,2) NOT NULL,
+    `Stock` int NOT NULL,
+    `ImageUrl` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Products` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:13:32.087 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `FullName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:13:32.161 +05:30 [INF] Executed DbCommand (70ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Orders` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `UserId` int NOT NULL,
+    `OrderNumber` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `TotalAmount` decimal(18,2) NOT NULL,
+    `Status` int NOT NULL,
+    `PayPalOrderId` longtext CHARACTER SET utf8mb4 NULL,
+    `PaymentStatus` longtext CHARACTER SET utf8mb4 NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    `CompletedAt` datetime(6) NULL,
+    CONSTRAINT `PK_Orders` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_Orders_Users_UserId` FOREIGN KEY (`UserId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:13:32.235 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `OrderItems` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `OrderId` int NOT NULL,
+    `ProductId` int NOT NULL,
+    `Quantity` int NOT NULL,
+    `UnitPrice` decimal(18,2) NOT NULL,
+    `TotalPrice` decimal(18,2) NOT NULL,
+    CONSTRAINT `PK_OrderItems` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_OrderItems_Orders_OrderId` FOREIGN KEY (`OrderId`) REFERENCES `Orders` (`Id`) ON DELETE CASCADE,
+    CONSTRAINT `FK_OrderItems_Products_ProductId` FOREIGN KEY (`ProductId`) REFERENCES `Products` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:13:32.247 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Products` (`Id`, `CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (1, TIMESTAMP '2025-10-21 03:43:22', 'High-performance laptop', 'laptop.jpg', 'Laptop', 999.99, 50),
+(2, TIMESTAMP '2025-10-21 03:43:22', 'Wireless mouse', 'mouse.jpg', 'Mouse', 29.99, 200),
+(3, TIMESTAMP '2025-10-21 03:43:22', 'Mechanical keyboard', 'keyboard.jpg', 'Keyboard', 79.99, 150),
+(4, TIMESTAMP '2025-10-21 03:43:22', '27-inch 4K monitor', 'monitor.jpg', 'Monitor', 399.99, 75);
+2025-10-21 09:13:32.278 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_OrderItems_OrderId` ON `OrderItems` (`OrderId`);
+2025-10-21 09:13:32.304 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_OrderItems_ProductId` ON `OrderItems` (`ProductId`);
+2025-10-21 09:13:32.320 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Orders_OrderNumber` ON `Orders` (`OrderNumber`);
+2025-10-21 09:13:32.336 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_Orders_UserId` ON `Orders` (`UserId`);
+2025-10-21 09:13:32.351 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Users_Email` ON `Users` (`Email`);
+2025-10-21 09:13:32.356 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20251021034323_InitialCreate', '9.0.10');
+2025-10-21 09:13:32.361 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:14:49.653 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:14:49.780 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:15:07.789 +05:30 [ERR] The model for context 'AppDbContext' changes each time it is built. This is usually caused by dynamic values used in a 'HasData' call (e.g. `new DateTime()`, `Guid.NewGuid()`). Add a new migration and examine its contents to locate the cause, and replace the dynamic call with a static, hardcoded value. See https://aka.ms/efcore-docs-pending-changes.
+2025-10-21 09:15:07.911 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:15:07.947 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:15:08.031 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:15:08.050 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:15:08.057 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:15:08.069 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 09:15:08.072 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:15:08.106 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 09:15:08.254 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 09:15:08.258 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 09:15:08.260 +05:30 [INF] Hosting environment: Development
+2025-10-21 09:15:08.262 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 09:19:00.489 +05:30 [INF] Application is shutting down...
+2025-10-21 09:19:16.837 +05:30 [INF] Executed DbCommand (3,153ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP DATABASE `ecommercedb`;
+2025-10-21 09:19:33.774 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `ecommercedb`;
+2025-10-21 09:19:33.839 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:19:33.846 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:19:34.348 +05:30 [INF] Executed DbCommand (443ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:19:34.364 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:19:34.373 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:19:34.386 +05:30 [INF] Applying migration '20251021034925_InitialCreate'.
+2025-10-21 09:19:34.433 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2025-10-21 09:19:34.708 +05:30 [INF] Executed DbCommand (271ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Products` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Price` decimal(18,2) NOT NULL,
+    `Stock` int NOT NULL,
+    `ImageUrl` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Products` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:19:34.737 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `FullName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:19:34.765 +05:30 [INF] Executed DbCommand (24ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Orders` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `UserId` int NOT NULL,
+    `OrderNumber` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `TotalAmount` decimal(18,2) NOT NULL,
+    `Status` int NOT NULL,
+    `PayPalOrderId` longtext CHARACTER SET utf8mb4 NULL,
+    `PaymentStatus` longtext CHARACTER SET utf8mb4 NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    `CompletedAt` datetime(6) NULL,
+    CONSTRAINT `PK_Orders` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_Orders_Users_UserId` FOREIGN KEY (`UserId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:19:34.810 +05:30 [INF] Executed DbCommand (40ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `OrderItems` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `OrderId` int NOT NULL,
+    `ProductId` int NOT NULL,
+    `Quantity` int NOT NULL,
+    `UnitPrice` decimal(18,2) NOT NULL,
+    `TotalPrice` decimal(18,2) NOT NULL,
+    CONSTRAINT `PK_OrderItems` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_OrderItems_Orders_OrderId` FOREIGN KEY (`OrderId`) REFERENCES `Orders` (`Id`) ON DELETE CASCADE,
+    CONSTRAINT `FK_OrderItems_Products_ProductId` FOREIGN KEY (`ProductId`) REFERENCES `Products` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:19:34.818 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Products` (`Id`, `CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (1, TIMESTAMP '0001-01-01 00:00:00', 'High-performance laptop', 'laptop.jpg', 'Laptop', 999.99, 50),
+(2, TIMESTAMP '0001-01-01 00:00:00', 'Wireless mouse', 'mouse.jpg', 'Mouse', 29.99, 200),
+(3, TIMESTAMP '0001-01-01 00:00:00', 'Mechanical keyboard', 'keyboard.jpg', 'Keyboard', 79.99, 150),
+(4, TIMESTAMP '0001-01-01 00:00:00', '27-inch 4K monitor', 'monitor.jpg', 'Monitor', 399.99, 75);
+2025-10-21 09:19:34.836 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_OrderItems_OrderId` ON `OrderItems` (`OrderId`);
+2025-10-21 09:19:34.853 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_OrderItems_ProductId` ON `OrderItems` (`ProductId`);
+2025-10-21 09:19:34.869 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Orders_OrderNumber` ON `Orders` (`OrderNumber`);
+2025-10-21 09:19:34.888 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_Orders_UserId` ON `Orders` (`UserId`);
+2025-10-21 09:19:34.905 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Users_Email` ON `Users` (`Email`);
+2025-10-21 09:19:34.911 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20251021034925_InitialCreate', '9.0.10');
+2025-10-21 09:19:34.917 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:20:37.668 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:20:37.736 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:20:37.805 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:20:37.820 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:20:37.828 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:20:37.843 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 09:20:37.845 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:20:37.879 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 09:20:37.985 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 09:20:37.989 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 09:20:37.991 +05:30 [INF] Hosting environment: Development
+2025-10-21 09:20:37.993 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 09:24:10.328 +05:30 [INF] Application is shutting down...
+2025-10-21 09:24:41.259 +05:30 [INF] Executed DbCommand (47ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP DATABASE `ecommercedb`;
+2025-10-21 09:24:56.629 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE DATABASE `ecommercedb`;
+2025-10-21 09:24:56.713 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:24:56.722 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:24:56.810 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:24:56.825 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:24:56.834 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:24:56.848 +05:30 [INF] Applying migration '20251021035448_InitialCreate'.
+2025-10-21 09:24:56.873 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER DATABASE CHARACTER SET utf8mb4;
+2025-10-21 09:24:56.886 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Products` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Name` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Description` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `Price` decimal(18,2) NOT NULL,
+    `Stock` int NOT NULL,
+    `ImageUrl` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Products` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:24:56.900 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Users` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `Email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `PasswordHash` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `FullName` longtext CHARACTER SET utf8mb4 NOT NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    CONSTRAINT `PK_Users` PRIMARY KEY (`Id`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:24:56.931 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `Orders` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `UserId` int NOT NULL,
+    `OrderNumber` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+    `TotalAmount` decimal(18,2) NOT NULL,
+    `Status` int NOT NULL,
+    `PayPalOrderId` longtext CHARACTER SET utf8mb4 NULL,
+    `PaymentStatus` longtext CHARACTER SET utf8mb4 NULL,
+    `CreatedAt` datetime(6) NOT NULL,
+    `CompletedAt` datetime(6) NULL,
+    CONSTRAINT `PK_Orders` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_Orders_Users_UserId` FOREIGN KEY (`UserId`) REFERENCES `Users` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:24:56.972 +05:30 [INF] Executed DbCommand (37ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE `OrderItems` (
+    `Id` int NOT NULL AUTO_INCREMENT,
+    `OrderId` int NOT NULL,
+    `ProductId` int NOT NULL,
+    `Quantity` int NOT NULL,
+    `UnitPrice` decimal(18,2) NOT NULL,
+    `TotalPrice` decimal(18,2) NOT NULL,
+    CONSTRAINT `PK_OrderItems` PRIMARY KEY (`Id`),
+    CONSTRAINT `FK_OrderItems_Orders_OrderId` FOREIGN KEY (`OrderId`) REFERENCES `Orders` (`Id`) ON DELETE CASCADE,
+    CONSTRAINT `FK_OrderItems_Products_ProductId` FOREIGN KEY (`ProductId`) REFERENCES `Products` (`Id`) ON DELETE CASCADE
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:24:56.991 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_OrderItems_OrderId` ON `OrderItems` (`OrderId`);
+2025-10-21 09:24:57.007 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_OrderItems_ProductId` ON `OrderItems` (`ProductId`);
+2025-10-21 09:24:57.023 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Orders_OrderNumber` ON `Orders` (`OrderNumber`);
+2025-10-21 09:24:57.046 +05:30 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX `IX_Orders_UserId` ON `Orders` (`UserId`);
+2025-10-21 09:24:57.063 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX `IX_Users_Email` ON `Users` (`Email`);
+2025-10-21 09:24:57.068 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20251021035448_InitialCreate', '9.0.10');
+2025-10-21 09:24:57.074 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:27:11.740 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:27:11.831 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:27:11.913 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:27:11.929 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:27:11.936 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:27:11.950 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 09:27:11.952 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:27:11.981 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 09:27:12.114 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 09:27:12.117 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 09:27:12.119 +05:30 [INF] Hosting environment: Development
+2025-10-21 09:27:12.120 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 09:27:17.266 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-10-21 09:27:17.339 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-21 09:27:17.429 +05:30 [INF] HTTP GET / responded 404 in 88.1764 ms
+2025-10-21 09:27:17.449 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 404 0 null 185.9015ms
+2025-10-21 09:27:17.460 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5070/, Response status code: 404
+2025-10-21 09:27:20.076 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar - null null
+2025-10-21 09:27:20.088 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:27:20.102 +05:30 [INF] Executing RedirectResult, redirecting to scalar/.
+2025-10-21 09:27:20.105 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:27:20.107 +05:30 [INF] HTTP GET /scalar responded 302 in 21.5610 ms
+2025-10-21 09:27:20.112 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar - 302 0 null 36.097ms
+2025-10-21 09:27:20.124 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-10-21 09:27:20.135 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:27:20.246 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-10-21 09:27:20.249 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:27:20.250 +05:30 [INF] HTTP GET /scalar/ responded 200 in 119.1160 ms
+2025-10-21 09:27:20.254 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 129.0663ms
+2025-10-21 09:27:20.285 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-10-21 09:27:20.286 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-10-21 09:27:20.291 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 09:27:20.297 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:27:20.299 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 09:27:20.308 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:27:20.308 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:27:20.325 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 09:27:20.326 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 30.5144 ms
+2025-10-21 09:27:20.339 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 53.0562ms
+2025-10-21 09:27:20.370 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 09:27:20.372 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 81.6866 ms
+2025-10-21 09:27:20.377 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 91.6247ms
+2025-10-21 09:27:20.802 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 09:27:20.948 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 145.1153ms
+2025-10-21 09:27:20.952 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 09:27:20.972 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 21.6786ms
+2025-10-21 09:27:21.984 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-10-21 09:27:21.989 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 09:27:21.991 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:27:21.994 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 09:27:21.998 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 8.7535 ms
+2025-10-21 09:27:22.003 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 19.4629ms
+2025-10-21 09:27:48.686 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products - application/json 153
+2025-10-21 09:27:48.691 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:27:48.692 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProduct (EcommerceCheckOut.MVC)'
+2025-10-21 09:27:48.723 +05:30 [INF] Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.Product]] CreateProduct(EcommerceCheckOut.MVC.Models.Product) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 09:27:49.034 +05:30 [INF] Executed DbCommand (30ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = Decimal), @p5='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 09:27:49.082 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'EcommerceCheckOut.MVC.Models.Product'.
+2025-10-21 09:27:49.116 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProduct (EcommerceCheckOut.MVC) in 384.1555ms
+2025-10-21 09:27:49.119 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProduct (EcommerceCheckOut.MVC)'
+2025-10-21 09:27:49.120 +05:30 [INF] HTTP POST /api/Products responded 201 in 429.5641 ms
+2025-10-21 09:27:49.127 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products - 201 null application/json; charset=utf-8 440.5811ms
+2025-10-21 09:29:23.071 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products - application/json 1207
+2025-10-21 09:29:23.080 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:29:23.085 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProduct (EcommerceCheckOut.MVC)'
+2025-10-21 09:29:23.090 +05:30 [INF] Route matched with {action = "CreateProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.Product]] CreateProduct(EcommerceCheckOut.MVC.Models.Product) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 09:29:23.130 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-21 09:29:23.178 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProduct (EcommerceCheckOut.MVC) in 84.2247ms
+2025-10-21 09:29:23.181 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProduct (EcommerceCheckOut.MVC)'
+2025-10-21 09:29:23.184 +05:30 [INF] HTTP POST /api/Products responded 400 in 104.1284 ms
+2025-10-21 09:29:23.188 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products - 400 null application/problem+json; charset=utf-8 117.8542ms
+2025-10-21 09:30:04.286 +05:30 [INF] Application is shutting down...
+2025-10-21 09:30:55.778 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:30:55.941 +05:30 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:30:56.219 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:30:56.270 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:30:56.315 +05:30 [INF] Executed DbCommand (26ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:30:56.531 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 09:30:56.573 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:30:56.632 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 09:30:56.798 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 09:30:56.801 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 09:30:56.803 +05:30 [INF] Hosting environment: Development
+2025-10-21 09:30:56.804 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 09:31:02.863 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-10-21 09:31:02.910 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-21 09:31:02.943 +05:30 [INF] HTTP GET / responded 404 in 32.1722 ms
+2025-10-21 09:31:02.954 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 404 0 null 93.8782ms
+2025-10-21 09:31:02.966 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5070/, Response status code: 404
+2025-10-21 09:31:06.514 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-10-21 09:31:06.533 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:31:06.672 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-10-21 09:31:06.674 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:31:06.676 +05:30 [INF] HTTP GET /scalar/ responded 200 in 148.3287 ms
+2025-10-21 09:31:06.679 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 186.375ms
+2025-10-21 09:31:06.733 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-10-21 09:31:06.734 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-10-21 09:31:06.746 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:31:06.746 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 09:31:06.751 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 09:31:06.766 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:31:06.766 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:31:06.774 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 09:31:06.775 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 31.7135 ms
+2025-10-21 09:31:06.786 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 52.2722ms
+2025-10-21 09:31:06.807 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 09:31:06.812 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 70.1917 ms
+2025-10-21 09:31:06.819 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 85.8137ms
+2025-10-21 09:31:07.021 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 09:31:07.177 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 155.5493ms
+2025-10-21 09:31:07.178 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 09:31:07.198 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 20.1698ms
+2025-10-21 09:31:07.254 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-10-21 09:31:07.259 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 09:31:07.263 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:31:07.265 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 09:31:07.268 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 8.9356 ms
+2025-10-21 09:31:07.271 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 16.1495ms
+2025-10-21 09:31:33.938 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 1207
+2025-10-21 09:31:33.945 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:31:33.947 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:31:33.972 +05:30 [INF] Route matched with {action = "CreateProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CreateProducts(System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 09:31:34.285 +05:30 [INF] Executed DbCommand (44ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = Decimal), @p5='?' (DbType = Int32), @p6='?' (DbType = DateTime), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (Size = 4000), @p10='?' (DbType = Decimal), @p11='?' (DbType = Int32), @p12='?' (DbType = DateTime), @p13='?' (Size = 4000), @p14='?' (Size = 4000), @p15='?' (Size = 4000), @p16='?' (DbType = Decimal), @p17='?' (DbType = Int32), @p18='?' (DbType = DateTime), @p19='?' (Size = 4000), @p20='?' (Size = 4000), @p21='?' (Size = 4000), @p22='?' (DbType = Decimal), @p23='?' (DbType = Int32), @p24='?' (DbType = DateTime), @p25='?' (Size = 4000), @p26='?' (Size = 4000), @p27='?' (Size = 4000), @p28='?' (DbType = Decimal), @p29='?' (DbType = Int32), @p30='?' (DbType = DateTime), @p31='?' (Size = 4000), @p32='?' (Size = 4000), @p33='?' (Size = 4000), @p34='?' (DbType = Decimal), @p35='?' (DbType = Int32), @p36='?' (DbType = DateTime), @p37='?' (Size = 4000), @p38='?' (Size = 4000), @p39='?' (Size = 4000), @p40='?' (DbType = Decimal), @p41='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p6, @p7, @p8, @p9, @p10, @p11);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p12, @p13, @p14, @p15, @p16, @p17);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p18, @p19, @p20, @p21, @p22, @p23);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p24, @p25, @p26, @p27, @p28, @p29);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p30, @p31, @p32, @p33, @p34, @p35);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p36, @p37, @p38, @p39, @p40, @p41);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 09:31:34.327 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 09:31:34.341 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC) in 361.8819ms
+2025-10-21 09:31:34.343 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:31:34.346 +05:30 [INF] HTTP POST /api/Products/bulk responded 200 in 400.8252 ms
+2025-10-21 09:31:34.353 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 200 null application/json; charset=utf-8 415.3615ms
+2025-10-21 09:39:59.147 +05:30 [INF] Application is shutting down...
+2025-10-21 09:54:56.222 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 09:54:56.314 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 09:54:56.444 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 09:54:56.474 +05:30 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 09:54:56.495 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 09:54:56.505 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 09:54:56.510 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 09:54:56.539 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 09:54:56.679 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 09:54:56.683 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 09:54:56.685 +05:30 [INF] Hosting environment: Development
+2025-10-21 09:54:56.687 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 09:55:06.776 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-10-21 09:55:06.823 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-21 09:55:06.863 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:55:06.982 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-10-21 09:55:06.991 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 09:55:06.996 +05:30 [INF] HTTP GET /scalar/ responded 200 in 172.1899 ms
+2025-10-21 09:55:07.010 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 236.6996ms
+2025-10-21 09:55:07.084 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-10-21 09:55:07.084 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-10-21 09:55:07.094 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 09:55:07.096 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:55:07.102 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 09:55:07.106 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:55:07.106 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:55:07.116 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 09:55:07.118 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 22.0674 ms
+2025-10-21 09:55:07.122 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 37.7623ms
+2025-10-21 09:55:07.159 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 09:55:07.162 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 70.0063 ms
+2025-10-21 09:55:07.167 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 83.2088ms
+2025-10-21 09:55:07.608 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 09:55:07.714 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 106.0181ms
+2025-10-21 09:55:07.717 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 09:55:07.733 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 16.2441ms
+2025-10-21 09:55:08.283 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-10-21 09:55:08.288 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 09:55:08.290 +05:30 [INF] Sending file with download name ''.
+2025-10-21 09:55:08.293 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 09:55:08.295 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 7.0214 ms
+2025-10-21 09:55:08.298 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 15.4605ms
+2025-10-21 09:55:13.755 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Products - null null
+2025-10-21 09:55:13.761 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:55:13.779 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 09:55:14.011 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-10-21 09:55:14.076 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 09:55:14.112 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 325.7245ms
+2025-10-21 09:55:14.114 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:55:14.116 +05:30 [INF] HTTP GET /api/Products responded 200 in 355.3907 ms
+2025-10-21 09:55:14.125 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Products - 200 null application/json; charset=utf-8 370.2792ms
+2025-10-21 09:55:44.058 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Orders - application/json 105
+2025-10-21 09:55:44.064 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:55:44.071 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-10-21 09:55:44.076 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-10-21 09:55:44.079 +05:30 [INF] HTTP POST /api/Orders responded 401 in 15.3900 ms
+2025-10-21 09:55:44.082 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Orders - 401 0 null 24.125ms
+2025-10-21 09:56:19.549 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Auth/register - application/json 74
+2025-10-21 09:56:19.553 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:56:19.555 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC)'
+2025-10-21 09:56:19.564 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Register(EcommerceCheckOut.MVC.Models.DTOs.RegisterRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-10-21 09:56:19.769 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`
+    WHERE `u`.`Email` = @__request_Email_0)
+2025-10-21 09:56:20.240 +05:30 [INF] Executed DbCommand (14ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 255), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Users` (`CreatedAt`, `Email`, `FullName`, `PasswordHash`)
+VALUES (@p0, @p1, @p2, @p3);
+SELECT `Id`
+FROM `Users`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 09:56:20.273 +05:30 [INF] User registered: nuski@gmail.com
+2025-10-21 09:56:20.300 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-10-21 09:56:20.304 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC) in 735.7835ms
+2025-10-21 09:56:20.306 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC)'
+2025-10-21 09:56:20.308 +05:30 [INF] HTTP POST /api/Auth/register responded 200 in 754.2342 ms
+2025-10-21 09:56:20.311 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Auth/register - 200 null application/json; charset=utf-8 762.0263ms
+2025-10-21 09:56:58.589 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Orders - application/json 105
+2025-10-21 09:56:58.598 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:56:59.201 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-10-21 09:56:59.298 +05:30 [INF] Route matched with {action = "CreateOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]] CreateOrder(EcommerceCheckOut.MVC.Models.DTOs.CreateOrderRequest) on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-10-21 09:57:04.232 +05:30 [INF] Executed DbCommand (88ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+WHERE `p`.`Id` = @__p_0
+LIMIT 1
+2025-10-21 09:57:04.300 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+WHERE `p`.`Id` = @__p_0
+LIMIT 1
+2025-10-21 09:57:04.992 +05:30 [INF] Executed DbCommand (251ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = DateTime), @p2='?' (Size = 255), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = Int32), @p6='?' (DbType = Decimal), @p7='?' (DbType = Int32), @p9='?' (DbType = Int32), @p8='?' (DbType = Int32), @p11='?' (DbType = Int32), @p10='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Orders` (`CompletedAt`, `CreatedAt`, `OrderNumber`, `PayPalOrderId`, `PaymentStatus`, `Status`, `TotalAmount`, `UserId`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+SELECT `Id`
+FROM `Orders`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+UPDATE `Products` SET `Stock` = @p8
+WHERE `Id` = @p9;
+SELECT ROW_COUNT();
+
+UPDATE `Products` SET `Stock` = @p10
+WHERE `Id` = @p11;
+SELECT ROW_COUNT();
+2025-10-21 09:57:05.114 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p12='?' (DbType = Int32), @p13='?' (DbType = Int32), @p14='?' (DbType = Int32), @p15='?' (DbType = Decimal), @p16='?' (DbType = Decimal), @p17='?' (DbType = Int32), @p18='?' (DbType = Int32), @p19='?' (DbType = Int32), @p20='?' (DbType = Decimal), @p21='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `OrderItems` (`OrderId`, `ProductId`, `Quantity`, `TotalPrice`, `UnitPrice`)
+VALUES (@p12, @p13, @p14, @p15, @p16);
+SELECT `Id`
+FROM `OrderItems`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `OrderItems` (`OrderId`, `ProductId`, `Quantity`, `TotalPrice`, `UnitPrice`)
+VALUES (@p17, @p18, @p19, @p20, @p21);
+SELECT `Id`
+FROM `OrderItems`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 09:57:05.875 +05:30 [INF] Published message to queue order-processing: {"Id":1,"OrderNumber":"ORD-20251021-100e5f2","UserId":1,"TotalAmount":3239.93,"Status":"Pending","CreatedAt":"2025-10-21T04:27:04.0067474Z"}
+2025-10-21 09:57:05.991 +05:30 [INF] Order created: ORD-20251021-100e5f2
+2025-10-21 09:57:06.759 +05:30 [INF] Executed DbCommand (434ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`OrderId`, `o`.`ProductId`, `o`.`Quantity`, `o`.`TotalPrice`, `o`.`UnitPrice`
+FROM `OrderItems` AS `o`
+WHERE `o`.`OrderId` = @__p_0
+2025-10-21 09:57:06.917 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.OrderResponse'.
+2025-10-21 09:57:07.465 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC) in 8163.3583ms
+2025-10-21 09:57:07.468 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-10-21 09:57:07.471 +05:30 [INF] HTTP POST /api/Orders responded 201 in 8874.3895 ms
+2025-10-21 09:57:07.475 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Orders - 201 null application/json; charset=utf-8 8886.912ms
+2025-10-21 09:58:14.248 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Products - null null
+2025-10-21 09:58:14.257 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:58:14.261 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 09:58:14.277 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-10-21 09:58:14.283 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 09:58:14.287 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 21.381ms
+2025-10-21 09:58:14.290 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:58:14.294 +05:30 [INF] HTTP GET /api/Products responded 200 in 40.2500 ms
+2025-10-21 09:58:14.298 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Products - 200 null application/json; charset=utf-8 50.475ms
+2025-10-21 09:58:15.167 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Products - null null
+2025-10-21 09:58:15.174 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:58:15.177 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 09:58:15.184 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-10-21 09:58:15.190 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 09:58:15.196 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 15.3435ms
+2025-10-21 09:58:15.198 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 09:58:15.200 +05:30 [INF] HTTP GET /api/Products responded 200 in 27.1656 ms
+2025-10-21 09:58:15.204 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Products - 200 null application/json; charset=utf-8 36.6412ms
+2025-10-21 09:58:28.215 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Payment/create/1 - text/plain;charset=UTF-8 0
+2025-10-21 09:58:28.219 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:58:28.225 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CreatePayment (EcommerceCheckOut.MVC)'
+2025-10-21 09:58:28.234 +05:30 [INF] Route matched with {action = "CreatePayment", controller = "Payment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CreatePayment(Int32) on controller EcommerceCheckOut.MVC.Controllers.PaymentController (EcommerceCheckOut.MVC).
+2025-10-21 09:58:28.655 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__orderId_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`
+FROM `Orders` AS `o`
+WHERE (`o`.`Id` = @__orderId_0) AND (`o`.`UserId` = @__userId_1)
+LIMIT 1
+2025-10-21 09:58:32.693 +05:30 [INF] PayPal order created: 4VV70185X3134271B
+2025-10-21 09:58:32.704 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 4000), @p1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET AUTOCOMMIT = 1;
+UPDATE `Orders` SET `PayPalOrderId` = @p0, `Status` = @p1
+WHERE `Id` = @p2;
+SELECT ROW_COUNT();
+2025-10-21 09:58:32.710 +05:30 [INF] Payment created for order ORD-20251021-100e5f2
+2025-10-21 09:58:32.713 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`3[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-21 09:58:32.717 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.PaymentController.CreatePayment (EcommerceCheckOut.MVC) in 4479.2965ms
+2025-10-21 09:58:32.720 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CreatePayment (EcommerceCheckOut.MVC)'
+2025-10-21 09:58:32.722 +05:30 [INF] HTTP POST /api/Payment/create/1 responded 200 in 4503.1459 ms
+2025-10-21 09:58:32.726 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Payment/create/1 - 200 null application/json; charset=utf-8 4511.7485ms
+2025-10-21 09:59:41.764 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Payment/capture/1 - text/plain;charset=UTF-8 0
+2025-10-21 09:59:41.772 +05:30 [INF] CORS policy execution successful.
+2025-10-21 09:59:41.777 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CapturePayment (EcommerceCheckOut.MVC)'
+2025-10-21 09:59:41.786 +05:30 [INF] Route matched with {action = "CapturePayment", controller = "Payment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CapturePayment(Int32) on controller EcommerceCheckOut.MVC.Controllers.PaymentController (EcommerceCheckOut.MVC).
+2025-10-21 09:59:41.809 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__orderId_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`
+FROM `Orders` AS `o`
+WHERE (`o`.`Id` = @__orderId_0) AND (`o`.`UserId` = @__userId_1)
+LIMIT 1
+2025-10-21 09:59:44.835 +05:30 [INF] PayPal order captured: 4VV70185X3134271B, Status: COMPLETED
+2025-10-21 09:59:44.895 +05:30 [INF] Executed DbCommand (54ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET AUTOCOMMIT = 1;
+UPDATE `Orders` SET `CompletedAt` = @p0, `PaymentStatus` = @p1, `Status` = @p2
+WHERE `Id` = @p3;
+SELECT ROW_COUNT();
+2025-10-21 09:59:44.911 +05:30 [INF] Published message to queue order-status-updates: {"Id":1,"OrderNumber":"ORD-20251021-100e5f2","Status":"PaymentCompleted","UpdatedAt":"2025-10-21T04:29:44.9019481Z"}
+2025-10-21 09:59:44.914 +05:30 [INF] Payment captured for order ORD-20251021-100e5f2
+2025-10-21 09:59:44.916 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType2`1[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-10-21 09:59:44.920 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.PaymentController.CapturePayment (EcommerceCheckOut.MVC) in 3129.1251ms
+2025-10-21 09:59:44.922 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CapturePayment (EcommerceCheckOut.MVC)'
+2025-10-21 09:59:44.924 +05:30 [INF] HTTP POST /api/Payment/capture/1 responded 200 in 3152.3835 ms
+2025-10-21 09:59:44.927 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Payment/capture/1 - 200 null application/json; charset=utf-8 3162.6831ms
+2025-10-21 10:17:27.507 +05:30 [INF] Application is shutting down...
+2025-10-21 10:30:34.990 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 10:30:35.096 +05:30 [INF] Executed DbCommand (34ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 10:30:35.186 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 10:30:35.221 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 10:30:35.242 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 10:30:35.255 +05:30 [INF] Applying migration '20251021050011_Role'.
+2025-10-21 10:30:35.377 +05:30 [INF] Executed DbCommand (107ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE `Users` ADD `Role` longtext CHARACTER SET utf8mb4 NOT NULL;
+2025-10-21 10:30:35.391 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `__EFMigrationsHistory` (`MigrationId`, `ProductVersion`)
+VALUES ('20251021050011_Role', '9.0.10');
+2025-10-21 10:30:35.396 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 10:31:13.219 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 10:31:13.290 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 10:31:13.365 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 10:31:13.384 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 10:31:13.394 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 10:31:13.405 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 10:31:13.410 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 10:31:13.652 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 10:31:15.504 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 10:31:15.509 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 10:31:15.510 +05:30 [INF] Hosting environment: Development
+2025-10-21 10:31:15.512 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 10:31:28.696 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-10-21 10:31:28.781 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-21 10:31:28.826 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 10:31:28.946 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-10-21 10:31:28.961 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 10:31:28.966 +05:30 [INF] HTTP GET /scalar/ responded 200 in 184.3323 ms
+2025-10-21 10:31:28.975 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 282.2112ms
+2025-10-21 10:31:29.066 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-10-21 10:31:29.066 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-10-21 10:31:29.073 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:31:29.081 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 10:31:29.081 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 10:31:29.096 +05:30 [INF] Sending file with download name ''.
+2025-10-21 10:31:29.096 +05:30 [INF] Sending file with download name ''.
+2025-10-21 10:31:29.113 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 10:31:29.117 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 44.9574 ms
+2025-10-21 10:31:29.121 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 55.2508ms
+2025-10-21 10:31:29.157 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 10:31:29.162 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 83.3173 ms
+2025-10-21 10:31:29.170 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 104.3485ms
+2025-10-21 10:31:30.073 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 10:31:30.248 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 173.9153ms
+2025-10-21 10:31:30.252 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 10:31:30.282 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 30.5494ms
+2025-10-21 10:31:31.165 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-10-21 10:31:31.173 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 10:31:31.176 +05:30 [INF] Sending file with download name ''.
+2025-10-21 10:31:31.178 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 10:31:31.180 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 11.6573 ms
+2025-10-21 10:31:31.188 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 23.5469ms
+2025-10-21 10:32:44.055 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Auth/register - application/json 92
+2025-10-21 10:32:44.063 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:32:44.065 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC)'
+2025-10-21 10:32:44.098 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Register(EcommerceCheckOut.MVC.Models.DTOs.RegisterRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-10-21 10:32:44.486 +05:30 [INF] Executed DbCommand (31ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`
+    WHERE `u`.`Email` = @__request_Email_0)
+2025-10-21 10:32:45.019 +05:30 [INF] Executed DbCommand (11ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 255), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Users` (`CreatedAt`, `Email`, `FullName`, `PasswordHash`, `Role`)
+VALUES (@p0, @p1, @p2, @p3, @p4);
+SELECT `Id`
+FROM `Users`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 10:32:45.051 +05:30 [INF] User registered: admin@gmail.com
+2025-10-21 10:32:45.125 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-10-21 10:32:45.137 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC) in 1032.3856ms
+2025-10-21 10:32:45.141 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC)'
+2025-10-21 10:32:45.142 +05:30 [INF] HTTP POST /api/Auth/register responded 200 in 1079.9885 ms
+2025-10-21 10:32:45.151 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Auth/register - 200 null application/json; charset=utf-8 1095.8374ms
+2025-10-21 10:34:38.517 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Orders - null null
+2025-10-21 10:34:38.762 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC)'
+2025-10-21 10:34:38.886 +05:30 [INF] Route matched with {action = "GetOrders", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]]] GetOrders() on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-10-21 10:34:43.760 +05:30 [INF] Executed DbCommand (118ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`, `s`.`Id`, `s`.`OrderId`, `s`.`ProductId`, `s`.`Quantity`, `s`.`TotalPrice`, `s`.`UnitPrice`, `s`.`Id0`, `s`.`CreatedAt`, `s`.`Description`, `s`.`ImageUrl`, `s`.`Name`, `s`.`Price`, `s`.`Stock`
+FROM `Orders` AS `o`
+LEFT JOIN (
+    SELECT `o0`.`Id`, `o0`.`OrderId`, `o0`.`ProductId`, `o0`.`Quantity`, `o0`.`TotalPrice`, `o0`.`UnitPrice`, `p`.`Id` AS `Id0`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+    FROM `OrderItems` AS `o0`
+    INNER JOIN `Products` AS `p` ON `o0`.`ProductId` = `p`.`Id`
+) AS `s` ON `o`.`Id` = `s`.`OrderId`
+WHERE `o`.`UserId` = @__userId_0
+ORDER BY `o`.`CreatedAt` DESC, `o`.`Id`, `s`.`Id`
+2025-10-21 10:34:43.770 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 10:34:43.815 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC) in 4924.5892ms
+2025-10-21 10:34:43.817 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC)'
+2025-10-21 10:34:43.822 +05:30 [INF] HTTP GET /api/Orders responded 200 in 5280.3527 ms
+2025-10-21 10:34:43.825 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Orders - 200 null application/json; charset=utf-8 5310.0713ms
+2025-10-21 10:37:15.228 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products - application/json 148
+2025-10-21 10:37:15.240 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:37:15.247 +05:30 [INF] Executing endpoint '415 HTTP Unsupported Media Type'
+2025-10-21 10:37:15.252 +05:30 [INF] Executed endpoint '415 HTTP Unsupported Media Type'
+2025-10-21 10:37:15.253 +05:30 [INF] HTTP POST /api/Products responded 415 in 15.2424 ms
+2025-10-21 10:37:15.257 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products - 415 0 null 29.6343ms
+2025-10-21 10:37:52.587 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 148
+2025-10-21 10:37:52.598 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:37:52.613 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:37:52.620 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:37:52.622 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 24.3575 ms
+2025-10-21 10:37:52.625 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 38.2593ms
+2025-10-21 10:37:54.946 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 148
+2025-10-21 10:37:54.952 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:37:54.955 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:37:54.957 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:37:54.958 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 6.6491 ms
+2025-10-21 10:37:54.960 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 14.2367ms
+2025-10-21 10:39:44.307 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Products - null null
+2025-10-21 10:39:44.318 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:39:44.369 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 10:39:44.643 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-10-21 10:39:44.723 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 10:39:44.752 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 377.931ms
+2025-10-21 10:39:44.754 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:39:44.756 +05:30 [INF] HTTP GET /api/Products responded 200 in 440.3850 ms
+2025-10-21 10:39:44.760 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Products - 200 null application/json; charset=utf-8 452.439ms
+2025-10-21 10:50:33.553 +05:30 [INF] Application is shutting down...
+2025-10-21 10:50:46.909 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 10:50:47.005 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 10:50:47.093 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 10:50:47.126 +05:30 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 10:50:47.152 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 10:50:47.162 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 10:50:47.167 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 10:50:47.202 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 10:50:47.329 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 10:50:47.334 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 10:50:47.336 +05:30 [INF] Hosting environment: Development
+2025-10-21 10:50:47.338 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 10:50:58.288 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-10-21 10:50:58.429 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-21 10:50:58.486 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 10:50:58.615 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-10-21 10:50:58.622 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 10:50:58.627 +05:30 [INF] HTTP GET /scalar/ responded 200 in 196.1844 ms
+2025-10-21 10:50:58.636 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 349.5203ms
+2025-10-21 10:50:58.817 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-10-21 10:50:58.817 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-10-21 10:50:58.827 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:50:58.831 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 10:50:58.831 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 10:50:58.844 +05:30 [INF] Sending file with download name ''.
+2025-10-21 10:50:58.844 +05:30 [INF] Sending file with download name ''.
+2025-10-21 10:50:58.857 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 10:50:58.864 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 38.5337 ms
+2025-10-21 10:50:58.868 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 50.8897ms
+2025-10-21 10:50:58.918 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 10:50:58.921 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 91.6909 ms
+2025-10-21 10:50:58.927 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 109.2647ms
+2025-10-21 10:50:59.736 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 10:50:59.865 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 129.0975ms
+2025-10-21 10:50:59.868 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 10:50:59.880 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 11.9742ms
+2025-10-21 10:51:01.176 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-10-21 10:51:01.421 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 10:51:01.440 +05:30 [INF] Sending file with download name ''.
+2025-10-21 10:51:01.470 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 10:51:01.496 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 81.3969 ms
+2025-10-21 10:51:01.568 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 392.6709ms
+2025-10-21 10:51:45.162 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Auth/register - application/json 93
+2025-10-21 10:51:45.168 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:51:45.169 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC)'
+2025-10-21 10:51:45.204 +05:30 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Register(EcommerceCheckOut.MVC.Models.DTOs.RegisterRequests) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-10-21 10:51:45.596 +05:30 [INF] Executed DbCommand (32ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM `Users` AS `u`
+    WHERE `u`.`Email` = @__request_Email_0)
+2025-10-21 10:51:46.158 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 255), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Users` (`CreatedAt`, `Email`, `FullName`, `PasswordHash`, `Role`)
+VALUES (@p0, @p1, @p2, @p3, @p4);
+SELECT `Id`
+FROM `Users`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 10:51:46.195 +05:30 [INF] User registered: admin@gmail.com with role Admin
+2025-10-21 10:51:46.237 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-10-21 10:51:46.251 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC) in 1038.1585ms
+2025-10-21 10:51:46.254 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Register (EcommerceCheckOut.MVC)'
+2025-10-21 10:51:46.258 +05:30 [INF] HTTP POST /api/Auth/register responded 200 in 1090.3975 ms
+2025-10-21 10:51:46.264 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Auth/register - 200 null application/json; charset=utf-8 1102.2652ms
+2025-10-21 10:53:02.409 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 122
+2025-10-21 10:53:02.424 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:53:02.506 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:53:02.520 +05:30 [INF] Route matched with {action = "CreateProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CreateProducts(System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.ProductCreateDto]) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 10:53:02.566 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-21 10:53:02.597 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC) in 72.4197ms
+2025-10-21 10:53:02.600 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:53:02.603 +05:30 [INF] HTTP POST /api/Products/bulk responded 400 in 179.2266 ms
+2025-10-21 10:53:02.607 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 400 null application/problem+json; charset=utf-8 199.1084ms
+2025-10-21 10:53:30.297 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:53:30.306 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:53:30.316 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:53:30.319 +05:30 [INF] Route matched with {action = "CreateProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CreateProducts(System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.ProductCreateDto]) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 10:53:30.463 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = Decimal), @p5='?' (DbType = Int32), @p6='?' (DbType = DateTime), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (Size = 4000), @p10='?' (DbType = Decimal), @p11='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p6, @p7, @p8, @p9, @p10, @p11);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 10:53:30.472 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 10:53:30.485 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC) in 162.2373ms
+2025-10-21 10:53:30.487 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:53:30.489 +05:30 [INF] HTTP POST /api/Products/bulk responded 200 in 183.3764 ms
+2025-10-21 10:53:30.493 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 200 null application/json; charset=utf-8 196.2764ms
+2025-10-21 10:53:41.996 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 125
+2025-10-21 10:53:42.001 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:53:42.006 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:53:42.009 +05:30 [INF] Route matched with {action = "CreateProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CreateProducts(System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.ProductCreateDto]) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 10:53:42.018 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2025-10-21 10:53:42.022 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC) in 9.8329ms
+2025-10-21 10:53:42.024 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:53:42.027 +05:30 [INF] HTTP POST /api/Products/bulk responded 400 in 25.4618 ms
+2025-10-21 10:53:42.030 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 400 null application/problem+json; charset=utf-8 34.354ms
+2025-10-21 10:54:03.840 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:54:03.847 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:54:03.849 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:54:03.852 +05:30 [INF] Route matched with {action = "CreateProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CreateProducts(System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.ProductCreateDto]) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 10:54:03.913 +05:30 [INF] Executed DbCommand (47ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = Decimal), @p5='?' (DbType = Int32), @p6='?' (DbType = DateTime), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (Size = 4000), @p10='?' (DbType = Decimal), @p11='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+INSERT INTO `Products` (`CreatedAt`, `Description`, `ImageUrl`, `Name`, `Price`, `Stock`)
+VALUES (@p6, @p7, @p8, @p9, @p10, @p11);
+SELECT `Id`
+FROM `Products`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-10-21 10:54:04.023 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 10:54:04.026 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC) in 172.0852ms
+2025-10-21 10:54:04.030 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.CreateProducts (EcommerceCheckOut.MVC)'
+2025-10-21 10:54:04.032 +05:30 [INF] HTTP POST /api/Products/bulk responded 200 in 184.8107 ms
+2025-10-21 10:54:04.036 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 200 null application/json; charset=utf-8 196.2065ms
+2025-10-21 10:54:27.493 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Auth/login - application/json 51
+2025-10-21 10:54:27.501 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:54:27.503 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-10-21 10:54:27.513 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Login(EcommerceCheckOut.MVC.Models.DTOs.LoginRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-10-21 10:54:27.588 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FullName`, `u`.`PasswordHash`, `u`.`Role`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__request_Email_0
+LIMIT 1
+2025-10-21 10:54:28.030 +05:30 [INF] User logged in: nuski@gmail.com
+2025-10-21 10:54:28.032 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-10-21 10:54:28.035 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC) in 515.537ms
+2025-10-21 10:54:28.037 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-10-21 10:54:28.039 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 538.6292 ms
+2025-10-21 10:54:28.042 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Auth/login - 200 null application/json; charset=utf-8 549.2929ms
+2025-10-21 10:55:07.655 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:55:07.662 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:55:07.669 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:55:07.677 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:55:07.678 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 15.9735 ms
+2025-10-21 10:55:07.682 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 26.453ms
+2025-10-21 10:55:09.406 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:55:09.411 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:55:09.413 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:55:09.415 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:55:09.417 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 6.0452 ms
+2025-10-21 10:55:09.421 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 14.8414ms
+2025-10-21 10:55:10.210 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:55:10.217 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:55:10.220 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:55:10.223 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:55:10.226 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 8.1719 ms
+2025-10-21 10:55:10.228 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 17.9568ms
+2025-10-21 10:55:10.804 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:55:10.810 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:55:10.811 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:55:10.812 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:55:10.814 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 4.0960 ms
+2025-10-21 10:55:10.816 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 11.7886ms
+2025-10-21 10:55:11.413 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:55:11.419 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:55:11.422 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:55:11.424 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:55:11.426 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 6.2842 ms
+2025-10-21 10:55:11.429 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 15.5639ms
+2025-10-21 10:55:15.018 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 264
+2025-10-21 10:55:15.023 +05:30 [INF] CORS policy execution successful.
+2025-10-21 10:55:15.025 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 10:55:15.027 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 10:55:15.030 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 6.7523 ms
+2025-10-21 10:55:15.033 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 14.3224ms
+2025-10-21 10:55:20.004 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Orders - null null
+2025-10-21 10:55:20.011 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC)'
+2025-10-21 10:55:20.021 +05:30 [INF] Route matched with {action = "GetOrders", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]]] GetOrders() on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-10-21 10:55:20.522 +05:30 [INF] Executed DbCommand (58ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`, `s`.`Id`, `s`.`OrderId`, `s`.`ProductId`, `s`.`Quantity`, `s`.`TotalPrice`, `s`.`UnitPrice`, `s`.`Id0`, `s`.`CreatedAt`, `s`.`Description`, `s`.`ImageUrl`, `s`.`Name`, `s`.`Price`, `s`.`Stock`
+FROM `Orders` AS `o`
+LEFT JOIN (
+    SELECT `o0`.`Id`, `o0`.`OrderId`, `o0`.`ProductId`, `o0`.`Quantity`, `o0`.`TotalPrice`, `o0`.`UnitPrice`, `p`.`Id` AS `Id0`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+    FROM `OrderItems` AS `o0`
+    INNER JOIN `Products` AS `p` ON `o0`.`ProductId` = `p`.`Id`
+) AS `s` ON `o`.`Id` = `s`.`OrderId`
+WHERE `o`.`UserId` = @__userId_0
+ORDER BY `o`.`CreatedAt` DESC, `o`.`Id`, `s`.`Id`
+2025-10-21 10:55:20.597 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 10:55:20.608 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC) in 583.4576ms
+2025-10-21 10:55:20.611 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC)'
+2025-10-21 10:55:20.612 +05:30 [INF] HTTP GET /api/Orders responded 200 in 602.4484 ms
+2025-10-21 10:55:20.615 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Orders - 200 null application/json; charset=utf-8 611.1674ms
+2025-10-21 10:59:58.554 +05:30 [INF] Application is shutting down...
+2025-10-21 11:00:13.455 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-10-21 11:00:13.568 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-10-21 11:00:13.708 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-10-21 11:00:13.730 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-10-21 11:00:13.741 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-10-21 11:00:13.755 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-10-21 11:00:13.758 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-10-21 11:00:13.804 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-10-21 11:00:14.017 +05:30 [INF] Now listening on: http://localhost:5070
+2025-10-21 11:00:14.023 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-10-21 11:00:14.026 +05:30 [INF] Hosting environment: Development
+2025-10-21 11:00:14.028 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\Individual project\EcommerceCheckOut.MVC
+2025-10-21 11:02:49.960 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Products - null null
+2025-10-21 11:02:50.064 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-10-21 11:02:50.164 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 11:02:50.190 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 11:02:50.455 +05:30 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-10-21 11:02:50.531 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 11:02:50.594 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 396.7225ms
+2025-10-21 11:02:50.601 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 11:02:50.607 +05:30 [INF] HTTP GET /api/Products responded 200 in 542.3385 ms
+2025-10-21 11:02:50.619 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Products - 200 null application/json; charset=utf-8 663.626ms
+2025-10-21 11:03:12.411 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Products/bulk - application/json 133
+2025-10-21 11:03:12.513 +05:30 [INF] CORS policy execution successful.
+2025-10-21 11:03:12.531 +05:30 [INF] Authorization failed. These requirements were not met:
+RolesAuthorizationRequirement:User.IsInRole must be true for one of the following roles: (Admin)
+2025-10-21 11:03:12.537 +05:30 [INF] AuthenticationScheme: Bearer was forbidden.
+2025-10-21 11:03:12.540 +05:30 [INF] HTTP POST /api/Products/bulk responded 403 in 29.3018 ms
+2025-10-21 11:03:12.545 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Products/bulk - 403 0 null 134.8452ms
+2025-10-21 11:03:22.188 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-10-21 11:03:22.194 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 11:03:22.299 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-10-21 11:03:22.302 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-10-21 11:03:22.303 +05:30 [INF] HTTP GET /scalar/ responded 200 in 110.5049 ms
+2025-10-21 11:03:22.306 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 118.2792ms
+2025-10-21 11:03:22.388 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-10-21 11:03:22.388 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-10-21 11:03:22.393 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 11:03:22.399 +05:30 [INF] CORS policy execution successful.
+2025-10-21 11:03:22.402 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 11:03:22.412 +05:30 [INF] Sending file with download name ''.
+2025-10-21 11:03:22.412 +05:30 [INF] Sending file with download name ''.
+2025-10-21 11:03:22.425 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-10-21 11:03:22.427 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 28.0920 ms
+2025-10-21 11:03:22.431 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 42.6941ms
+2025-10-21 11:03:22.462 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-10-21 11:03:22.465 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 71.4020 ms
+2025-10-21 11:03:22.468 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 80.7069ms
+2025-10-21 11:03:22.892 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 11:03:23.074 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 181.4068ms
+2025-10-21 11:03:23.076 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-10-21 11:03:23.097 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 21.0494ms
+2025-10-21 11:03:24.094 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-10-21 11:03:24.546 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 11:03:24.557 +05:30 [INF] Sending file with download name ''.
+2025-10-21 11:03:24.560 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-10-21 11:03:24.630 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 84.4944 ms
+2025-10-21 11:03:24.641 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 547.7537ms
+2025-10-21 11:03:36.821 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Products - null null
+2025-10-21 11:03:36.826 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 11:03:36.828 +05:30 [INF] Route matched with {action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-10-21 11:03:36.901 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-10-21 11:03:36.907 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-10-21 11:03:36.909 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 77.9762ms
+2025-10-21 11:03:36.911 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-10-21 11:03:36.913 +05:30 [INF] HTTP GET /api/Products responded 200 in 87.5361 ms
+2025-10-21 11:03:36.917 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Products - 200 null application/json; charset=utf-8 95.7159ms
+2025-10-21 12:06:02.774 +05:30 [INF] Application is shutting down...

@@ -1,0 +1,74 @@
+@model EcommerceCheckOut.MVC.Models.Product
+@{
+    Layout = "_Layout";
+    ViewBag.Title = Model.Name;
+}
+
+<div class="container my-5">
+    <div class="row">
+        <!-- Product Image -->
+        <div class="col-md-6">
+            @{
+                var imagePath = !string.IsNullOrEmpty(Model.ImageUrl)
+                    ? Url.Content($"~/images/products/{Model.ImageUrl}")
+                    : $"https://source.unsplash.com/500x500/?{Uri.EscapeDataString(Model.Name)}";
+            }
+            <img src="@imagePath" class="img-fluid rounded shadow" alt="@Model.Name" style="max-height: 500px; width: 100%; object-fit: cover;" />
+        </div>
+
+        <!-- Product Info -->
+        <div class="col-md-6">
+            <h1 class="mb-3">@Model.Name</h1>
+            <p class="text-success h4">@Model.Price.ToString("C")</p>
+            <p class="text-muted">@Model.Description</p>
+
+            @if (Model.Stock > 0)
+            {
+                <span class="badge bg-success mb-3 fs-6">@Model.Stock In Stock</span>
+            }
+            else
+            {
+                <span class="badge bg-danger mb-3 fs-6">Out of Stock</span>
+            }
+
+            <div class="mb-3">
+                <label for="quantity" class="form-label fw-bold">Quantity</label>
+                <input type="number" id="quantity" class="form-control w-25" value="1" min="1" max="@Model.Stock" />
+            </div>
+
+            <button id="addToCartBtn" class="btn btn-primary btn-lg" @(Model.Stock == 0 ? "disabled" : "")>
+                <i class="bi bi-cart-plus"></i> Add to Cart
+            </button>
+            <a href="/Products" class="btn btn-outline-secondary btn-lg ms-2">
+                <i class="bi bi-arrow-left"></i> Back to Products
+            </a>
+
+            <div id="successMessage" class="alert alert-success mt-3" style="display:none;">
+                <i class="bi bi-check-circle"></i> Product added to cart!
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+const productId = @Model.Id;
+const productName = '@Model.Name';
+const price = @Model.Price;
+const imageUrl = '@Model.ImageUrl';
+
+document.getElementById('addToCartBtn').addEventListener('click', function() {
+    const quantity = parseInt(document.getElementById('quantity').value);
+    
+    for (let i = 0; i < quantity; i++) {
+        addToCart(productId, productName, price, imageUrl);
+    }
+    
+    const successMsg = document.getElementById('successMessage');
+    successMsg.style.display = 'block';
+    setTimeout(() => {
+        successMsg.style.display = 'none';
+    }, 2000);
+});
+</script>
+}

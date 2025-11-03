@@ -1,0 +1,1416 @@
+2025-11-04 02:44:13.062 +05:30 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2025-11-04 02:44:13.232 +05:30 [INF] Executed DbCommand (27ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT GET_LOCK('__ecommercedb_EFMigrationsLock', 259200)
+2025-11-04 02:44:13.453 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE IF NOT EXISTS `__EFMigrationsHistory` (
+    `MigrationId` varchar(150) CHARACTER SET utf8mb4 NOT NULL,
+    `ProductVersion` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+    CONSTRAINT `PK___EFMigrationsHistory` PRIMARY KEY (`MigrationId`)
+) CHARACTER SET=utf8mb4;
+2025-11-04 02:44:13.503 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_SCHEMA='ecommercedb' AND TABLE_NAME='__EFMigrationsHistory';
+2025-11-04 02:44:13.653 +05:30 [INF] Executed DbCommand (140ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `MigrationId`, `ProductVersion`
+FROM `__EFMigrationsHistory`
+ORDER BY `MigrationId`;
+2025-11-04 02:44:13.746 +05:30 [INF] No migrations were applied. The database is already up to date.
+2025-11-04 02:44:13.760 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT RELEASE_LOCK('__ecommercedb_EFMigrationsLock')
+2025-11-04 02:44:13.832 +05:30 [INF] User profile is available. Using 'C:\Users\Nuski\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-11-04 02:44:14.163 +05:30 [INF] Now listening on: http://localhost:5070
+2025-11-04 02:44:14.174 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2025-11-04 02:44:14.180 +05:30 [INF] Hosting environment: Development
+2025-11-04 02:44:14.187 +05:30 [INF] Content root path: C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC
+2025-11-04 02:44:41.538 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 02:44:41.626 +05:30 [WRN] Failed to determine the https port for redirect.
+2025-11-04 02:44:41.747 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:44:41.774 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:44:41.811 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 02:44:41.868 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:44:42.082 +05:30 [INF] Executed ViewResult - view Index executed in 217.4434ms.
+2025-11-04 02:44:42.101 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 282.8852ms
+2025-11-04 02:44:42.159 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:44:42.170 +05:30 [INF] HTTP GET / responded 200 in 543.0939 ms
+2025-11-04 02:44:42.192 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 657.0793ms
+2025-11-04 02:44:42.315 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/js/app.js - null null
+2025-11-04 02:44:42.316 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/css/site.css - null null
+2025-11-04 02:44:42.352 +05:30 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\css\site.css'
+2025-11-04 02:44:42.363 +05:30 [INF] HTTP GET /css/site.css responded 200 in 32.6355 ms
+2025-11-04 02:44:42.378 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/css/site.css - 200 2028 text/css 62.1213ms
+2025-11-04 02:44:42.530 +05:30 [INF] Sending file. Request path: '/js/app.js'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\js\app.js'
+2025-11-04 02:44:42.619 +05:30 [INF] HTTP GET /js/app.js responded 200 in 294.0200 ms
+2025-11-04 02:44:42.633 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/js/app.js - 200 6611 text/javascript 317.5161ms
+2025-11-04 02:44:44.721 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/favicon.ico - null null
+2025-11-04 02:44:44.737 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:44:44.746 +05:30 [INF] HTTP GET /favicon.ico responded 404 in 16.5438 ms
+2025-11-04 02:44:44.751 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/favicon.ico - 404 0 null 30.1562ms
+2025-11-04 02:44:44.764 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5070/favicon.ico, Response status code: 404
+2025-11-04 02:45:01.048 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products - null null
+2025-11-04 02:45:01.058 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:45:01.062 +05:30 [INF] Executing endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:01.079 +05:30 [INF] Route matched with {action = "Index", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:01.112 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:45:01.117 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:45:01.191 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products - null null
+2025-11-04 02:45:01.195 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:01.200 +05:30 [INF] Route matched with {area = "Api", action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:01.477 +05:30 [INF] Executed DbCommand (29ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-11-04 02:45:01.541 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 02:45:01.580 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 377.1322ms
+2025-11-04 02:45:01.583 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:01.584 +05:30 [INF] Received HTTP response headers after 462.8828ms - 200
+2025-11-04 02:45:01.586 +05:30 [INF] HTTP GET /api/products responded 200 in 391.2367 ms
+2025-11-04 02:45:01.587 +05:30 [INF] End processing HTTP request after 475.8621ms - 200
+2025-11-04 02:45:01.595 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products - 200 null application/json; charset=utf-8 403.9501ms
+2025-11-04 02:45:01.608 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:45:01.636 +05:30 [INF] Executed ViewResult - view Index executed in 28.8451ms.
+2025-11-04 02:45:01.639 +05:30 [INF] Executed action ProductsController.Index (EcommerceCheckOut.MVC) in 556.0619ms
+2025-11-04 02:45:01.642 +05:30 [INF] Executed endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:01.645 +05:30 [INF] HTTP GET /Products responded 200 in 592.5293 ms
+2025-11-04 02:45:01.648 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products - 200 null text/html; charset=utf-8 599.8834ms
+2025-11-04 02:45:01.666 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/images/products/laptop.jpg - null null
+2025-11-04 02:45:01.667 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/images/products/mouse.jpg - null null
+2025-11-04 02:45:01.711 +05:30 [INF] Sending file. Request path: '/images/products/mouse.jpg'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\images\products\mouse.jpg'
+2025-11-04 02:45:01.712 +05:30 [INF] Sending file. Request path: '/images/products/laptop.jpg'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\images\products\Laptop.jpg'
+2025-11-04 02:45:01.717 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/images/products/external-hard-drive.jpg - null null
+2025-11-04 02:45:01.717 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/images/products/keyboard.jpg - null null
+2025-11-04 02:45:01.717 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/images/products/monitor.jpg - null null
+2025-11-04 02:45:01.718 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/images/products/usb-c-hub.jpg - null null
+2025-11-04 02:45:01.744 +05:30 [INF] HTTP GET /images/products/mouse.jpg responded 200 in 69.3975 ms
+2025-11-04 02:45:01.827 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/images/products/mouse.jpg - 200 37855 image/jpeg 159.7611ms
+2025-11-04 02:45:01.775 +05:30 [INF] Sending file. Request path: '/images/products/external-hard-drive.jpg'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\images\products\external-hard-drive.jpg'
+2025-11-04 02:45:01.799 +05:30 [INF] Sending file. Request path: '/images/products/keyboard.jpg'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\images\products\keyboard.jpg'
+2025-11-04 02:45:01.853 +05:30 [INF] HTTP GET /images/products/keyboard.jpg responded 200 in 98.3577 ms
+2025-11-04 02:45:01.747 +05:30 [INF] HTTP GET /images/products/laptop.jpg responded 200 in 74.0229 ms
+2025-11-04 02:45:01.829 +05:30 [INF] Sending file. Request path: '/images/products/usb-c-hub.jpg'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\images\products\usb-c-hub.jpg'
+2025-11-04 02:45:01.847 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/images/products/gaming-headset.jpg - null null
+2025-11-04 02:45:01.850 +05:30 [INF] HTTP GET /images/products/external-hard-drive.jpg responded 200 in 99.6057 ms
+2025-11-04 02:45:01.802 +05:30 [INF] Sending file. Request path: '/images/products/monitor.jpg'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\images\products\monitor.jpg'
+2025-11-04 02:45:01.861 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/images/products/keyboard.jpg - 200 102614 image/jpeg 143.942ms
+2025-11-04 02:45:01.864 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/images/products/laptop.jpg - 200 102642 image/jpeg 197.3589ms
+2025-11-04 02:45:01.866 +05:30 [INF] HTTP GET /images/products/usb-c-hub.jpg responded 200 in 94.8804 ms
+2025-11-04 02:45:01.876 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/images/products/external-hard-drive.jpg - 200 46894 image/jpeg 159.3372ms
+2025-11-04 02:45:01.880 +05:30 [INF] HTTP GET /images/products/monitor.jpg responded 200 in 118.2995 ms
+2025-11-04 02:45:01.896 +05:30 [INF] Sending file. Request path: '/images/products/gaming-headset.jpg'. Physical path: 'C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\wwwroot\images\products\gaming-headset.jpg'
+2025-11-04 02:45:01.900 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/images/products/usb-c-hub.jpg - 200 14922 image/jpeg 182.4232ms
+2025-11-04 02:45:01.911 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/images/products/monitor.jpg - 200 48821 image/jpeg 194.5624ms
+2025-11-04 02:45:01.914 +05:30 [INF] HTTP GET /images/products/gaming-headset.jpg responded 200 in 40.9518 ms
+2025-11-04 02:45:01.947 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/images/products/gaming-headset.jpg - 200 35886 image/jpeg 99.9469ms
+2025-11-04 02:45:29.797 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 02:45:29.804 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:45:29.808 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:29.811 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:29.817 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:45:29.822 +05:30 [INF] Executed ViewResult - view Index executed in 5.3499ms.
+2025-11-04 02:45:29.825 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 8.4781ms
+2025-11-04 02:45:29.828 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:29.830 +05:30 [INF] HTTP GET / responded 200 in 27.8732 ms
+2025-11-04 02:45:29.834 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 36.947ms
+2025-11-04 02:45:32.471 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Account/Login - null null
+2025-11-04 02:45:32.476 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:45:32.481 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AccountController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:32.486 +05:30 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller EcommerceCheckOut.MVC.Controllers.AccountController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:32.491 +05:30 [INF] Executing ViewResult, running view Login.
+2025-11-04 02:45:32.498 +05:30 [INF] Executed ViewResult - view Login executed in 7.7854ms.
+2025-11-04 02:45:32.502 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AccountController.Login (EcommerceCheckOut.MVC) in 12.0464ms
+2025-11-04 02:45:32.506 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AccountController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:32.508 +05:30 [INF] HTTP GET /Account/Login responded 200 in 32.9404 ms
+2025-11-04 02:45:32.514 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Account/Login - 200 null text/html; charset=utf-8 42.6829ms
+2025-11-04 02:45:38.548 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/auth/login - application/json 46
+2025-11-04 02:45:38.559 +05:30 [INF] CORS policy execution successful.
+2025-11-04 02:45:38.563 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:45:38.567 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:38.583 +05:30 [INF] Route matched with {area = "Api", action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Login(EcommerceCheckOut.MVC.Models.DTOs.LoginRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:38.950 +05:30 [INF] Executed DbCommand (36ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FullName`, `u`.`PasswordHash`, `u`.`Role`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__request_Email_0
+LIMIT 1
+2025-11-04 02:45:39.368 +05:30 [INF] User logged in: nuski@gmail.com
+2025-11-04 02:45:39.373 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-11-04 02:45:39.390 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC) in 802.1662ms
+2025-11-04 02:45:39.393 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:39.395 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 842.3750 ms
+2025-11-04 02:45:39.399 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/auth/login - 200 null application/json; charset=utf-8 851.4838ms
+2025-11-04 02:45:39.423 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 02:45:39.429 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:45:39.434 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:39.439 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:39.445 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:45:39.447 +05:30 [INF] Executed ViewResult - view Index executed in 2.295ms.
+2025-11-04 02:45:39.452 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 7.3568ms
+2025-11-04 02:45:39.456 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:39.460 +05:30 [INF] HTTP GET / responded 200 in 30.8699 ms
+2025-11-04 02:45:39.463 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 40.4213ms
+2025-11-04 02:45:43.837 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 02:45:43.842 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:45:43.845 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:43.847 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:43.854 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:45:43.857 +05:30 [INF] Executed ViewResult - view Index executed in 3.2854ms.
+2025-11-04 02:45:43.860 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 6.555ms
+2025-11-04 02:45:43.863 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:43.865 +05:30 [INF] HTTP GET / responded 200 in 24.0201 ms
+2025-11-04 02:45:43.870 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 33.2971ms
+2025-11-04 02:45:47.412 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Account/Register - null null
+2025-11-04 02:45:47.420 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:45:47.425 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AccountController.Register (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:47.428 +05:30 [INF] Route matched with {action = "Register", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller EcommerceCheckOut.MVC.Controllers.AccountController (EcommerceCheckOut.MVC).
+2025-11-04 02:45:47.434 +05:30 [INF] Executing ViewResult, running view Register.
+2025-11-04 02:45:47.443 +05:30 [INF] Executed ViewResult - view Register executed in 10.8091ms.
+2025-11-04 02:45:47.446 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AccountController.Register (EcommerceCheckOut.MVC) in 13.7394ms
+2025-11-04 02:45:47.448 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AccountController.Register (EcommerceCheckOut.MVC)'
+2025-11-04 02:45:47.454 +05:30 [INF] HTTP GET /Account/Register responded 200 in 34.9497 ms
+2025-11-04 02:45:47.457 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Account/Register - 200 null text/html; charset=utf-8 45.511ms
+2025-11-04 02:46:03.789 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar - null null
+2025-11-04 02:46:03.796 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:03.800 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:03.815 +05:30 [INF] Executing RedirectResult, redirecting to scalar/.
+2025-11-04 02:46:03.819 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:03.822 +05:30 [INF] HTTP GET /scalar responded 302 in 25.7686 ms
+2025-11-04 02:46:03.827 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar - 302 0 null 37.3893ms
+2025-11-04 02:46:03.839 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-11-04 02:46:03.844 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:03.848 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:03.967 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-11-04 02:46:03.968 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:03.970 +05:30 [INF] HTTP GET /scalar/ responded 200 in 126.2407 ms
+2025-11-04 02:46:03.973 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 134.3698ms
+2025-11-04 02:46:03.994 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-11-04 02:46:03.995 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-11-04 02:46:04.001 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:04.008 +05:30 [INF] CORS policy execution successful.
+2025-11-04 02:46:04.009 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 02:46:04.011 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:04.030 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 02:46:04.033 +05:30 [INF] Sending file with download name ''.
+2025-11-04 02:46:04.039 +05:30 [INF] Sending file with download name ''.
+2025-11-04 02:46:04.042 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 02:46:04.043 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 200 in 38.6428 ms
+2025-11-04 02:46:04.047 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 200 1046 text/javascript 51.491ms
+2025-11-04 02:46:04.124 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-11-04 02:46:04.131 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 02:46:04.135 +05:30 [INF] CORS policy execution successful.
+2025-11-04 02:46:04.137 +05:30 [INF] HTTP GET /scalar/scalar.js responded 200 in 137.7010 ms
+2025-11-04 02:46:04.138 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:04.142 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 200 926401 text/javascript 147.2013ms
+2025-11-04 02:46:04.146 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-11-04 02:46:04.155 +05:30 [INF] Sending file with download name ''.
+2025-11-04 02:46:04.157 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-11-04 02:46:04.159 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 27.3488 ms
+2025-11-04 02:46:04.161 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 37.6765ms
+2025-11-04 02:46:04.568 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 02:46:04.681 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 113.1774ms
+2025-11-04 02:46:04.682 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 02:46:04.709 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 27.1109ms
+2025-11-04 02:46:05.551 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - null null
+2025-11-04 02:46:05.570 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:05.576 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-11-04 02:46:05.579 +05:30 [INF] Sending file with download name ''.
+2025-11-04 02:46:05.596 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/favicon.svg'
+2025-11-04 02:46:05.607 +05:30 [INF] HTTP GET /scalar/favicon.svg responded 200 in 45.6810 ms
+2025-11-04 02:46:05.611 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/favicon.svg - 200 533 image/svg+xml 59.4101ms
+2025-11-04 02:46:16.943 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 02:46:16.947 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:16.951 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:16.954 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:16.957 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:46:16.960 +05:30 [INF] Executed ViewResult - view Index executed in 2.3489ms.
+2025-11-04 02:46:16.963 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 5.2837ms
+2025-11-04 02:46:16.967 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:16.970 +05:30 [INF] HTTP GET / responded 200 in 23.2260 ms
+2025-11-04 02:46:16.973 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 30.2112ms
+2025-11-04 02:46:21.990 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar - null null
+2025-11-04 02:46:21.995 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:21.999 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:22.001 +05:30 [INF] Executing RedirectResult, redirecting to scalar/.
+2025-11-04 02:46:22.003 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:22.005 +05:30 [INF] HTTP GET /scalar responded 302 in 10.1829 ms
+2025-11-04 02:46:22.009 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar - 302 0 null 19.6801ms
+2025-11-04 02:46:22.017 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-11-04 02:46:22.021 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:22.027 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:22.032 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-11-04 02:46:22.035 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 02:46:22.038 +05:30 [INF] HTTP GET /scalar/ responded 200 in 17.3820 ms
+2025-11-04 02:46:22.041 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 24.6306ms
+2025-11-04 02:46:22.057 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-11-04 02:46:22.057 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-11-04 02:46:22.061 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:22.065 +05:30 [INF] CORS policy execution successful.
+2025-11-04 02:46:22.070 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 02:46:22.072 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:22.074 +05:30 [INF] Sending file with download name ''.
+2025-11-04 02:46:22.080 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 02:46:22.089 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 02:46:22.090 +05:30 [INF] Sending file with download name ''.
+2025-11-04 02:46:22.091 +05:30 [INF] HTTP GET /scalar/scalar.js responded 304 in 30.4498 ms
+2025-11-04 02:46:22.093 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 02:46:22.096 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 304 null null 39.3536ms
+2025-11-04 02:46:22.099 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 33.9202 ms
+2025-11-04 02:46:22.108 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 304 null null 50.7621ms
+2025-11-04 02:46:22.321 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 02:46:22.329 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 8.0668ms
+2025-11-04 02:46:22.340 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 02:46:22.357 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 16.1721ms
+2025-11-04 02:46:32.187 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products - null null
+2025-11-04 02:46:32.193 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:32.197 +05:30 [INF] Executing endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:32.203 +05:30 [INF] Route matched with {action = "Index", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:32.207 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:46:32.210 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:46:32.217 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products - null null
+2025-11-04 02:46:32.225 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:32.227 +05:30 [INF] Route matched with {area = "Api", action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:32.240 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-11-04 02:46:32.244 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 02:46:32.246 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 16.6197ms
+2025-11-04 02:46:32.246 +05:30 [INF] Received HTTP response headers after 34.7254ms - 200
+2025-11-04 02:46:32.252 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:32.255 +05:30 [INF] End processing HTTP request after 47.3822ms - 200
+2025-11-04 02:46:32.257 +05:30 [INF] HTTP GET /api/products responded 200 in 31.5757 ms
+2025-11-04 02:46:32.261 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products - 200 null application/json; charset=utf-8 43.4806ms
+2025-11-04 02:46:32.265 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:46:32.275 +05:30 [INF] Executed ViewResult - view Index executed in 10.8614ms.
+2025-11-04 02:46:32.277 +05:30 [INF] Executed action ProductsController.Index (EcommerceCheckOut.MVC) in 71.0722ms
+2025-11-04 02:46:32.280 +05:30 [INF] Executed endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:32.282 +05:30 [INF] HTTP GET /Products responded 200 in 89.4378 ms
+2025-11-04 02:46:32.287 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products - 200 null text/html; charset=utf-8 99.612ms
+2025-11-04 02:46:36.697 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products - null null
+2025-11-04 02:46:36.702 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:36.706 +05:30 [INF] Executing endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:36.708 +05:30 [INF] Route matched with {action = "Index", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:36.712 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:46:36.715 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:46:36.718 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products - null null
+2025-11-04 02:46:36.722 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:36.724 +05:30 [INF] Route matched with {area = "Api", action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:36.729 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-11-04 02:46:36.732 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 02:46:36.734 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 7.2612ms
+2025-11-04 02:46:36.734 +05:30 [INF] Received HTTP response headers after 16.8443ms - 200
+2025-11-04 02:46:36.736 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:36.739 +05:30 [INF] End processing HTTP request after 26.2723ms - 200
+2025-11-04 02:46:36.741 +05:30 [INF] HTTP GET /api/products responded 200 in 18.2382 ms
+2025-11-04 02:46:36.745 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products - 200 null application/json; charset=utf-8 26.7827ms
+2025-11-04 02:46:36.745 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:46:36.754 +05:30 [INF] Executed ViewResult - view Index executed in 8.9807ms.
+2025-11-04 02:46:36.756 +05:30 [INF] Executed action ProductsController.Index (EcommerceCheckOut.MVC) in 45.046ms
+2025-11-04 02:46:36.758 +05:30 [INF] Executed endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:36.760 +05:30 [INF] HTTP GET /Products responded 200 in 58.2909 ms
+2025-11-04 02:46:36.764 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products - 200 null text/html; charset=utf-8 66.6563ms
+2025-11-04 02:46:37.976 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 02:46:37.981 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:37.986 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:37.989 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:37.992 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:46:37.995 +05:30 [INF] Executed ViewResult - view Index executed in 3.2284ms.
+2025-11-04 02:46:38.000 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 8.8051ms
+2025-11-04 02:46:38.003 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:38.008 +05:30 [INF] HTTP GET / responded 200 in 27.8123 ms
+2025-11-04 02:46:38.017 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 41.0386ms
+2025-11-04 02:46:40.627 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products - null null
+2025-11-04 02:46:40.633 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:40.637 +05:30 [INF] Executing endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:40.639 +05:30 [INF] Route matched with {action = "Index", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:40.643 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:46:40.645 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products
+2025-11-04 02:46:40.650 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products - null null
+2025-11-04 02:46:40.656 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:40.659 +05:30 [INF] Route matched with {area = "Api", action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:40.668 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-11-04 02:46:40.672 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 02:46:40.675 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 13.441ms
+2025-11-04 02:46:40.676 +05:30 [INF] Received HTTP response headers after 26.7643ms - 200
+2025-11-04 02:46:40.677 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:40.679 +05:30 [INF] End processing HTTP request after 36.4059ms - 200
+2025-11-04 02:46:40.681 +05:30 [INF] HTTP GET /api/products responded 200 in 25.4211 ms
+2025-11-04 02:46:40.688 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products - 200 null application/json; charset=utf-8 37.4845ms
+2025-11-04 02:46:40.688 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:46:40.697 +05:30 [INF] Executed ViewResult - view Index executed in 8.5662ms.
+2025-11-04 02:46:40.703 +05:30 [INF] Executed action ProductsController.Index (EcommerceCheckOut.MVC) in 60.8283ms
+2025-11-04 02:46:40.705 +05:30 [INF] Executed endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:40.707 +05:30 [INF] HTTP GET /Products responded 200 in 74.5317 ms
+2025-11-04 02:46:40.710 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products - 200 null text/html; charset=utf-8 82.6535ms
+2025-11-04 02:46:41.792 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 02:46:41.797 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 02:46:41.806 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:41.808 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 02:46:41.814 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 02:46:41.819 +05:30 [INF] Executed ViewResult - view Index executed in 5.0969ms.
+2025-11-04 02:46:41.821 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 8.113ms
+2025-11-04 02:46:41.825 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 02:46:41.828 +05:30 [INF] HTTP GET / responded 200 in 31.3889 ms
+2025-11-04 02:46:41.837 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 44.4404ms
+2025-11-04 03:00:11.820 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar - null null
+2025-11-04 03:00:11.859 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:00:11.872 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:00:11.876 +05:30 [INF] Executing RedirectResult, redirecting to scalar/.
+2025-11-04 03:00:11.878 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:00:11.881 +05:30 [INF] HTTP GET /scalar responded 302 in 46.9457 ms
+2025-11-04 03:00:11.885 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar - 302 0 null 66.0788ms
+2025-11-04 03:00:11.890 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-11-04 03:00:11.895 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:00:11.899 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:00:11.907 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-11-04 03:00:11.910 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:00:11.911 +05:30 [INF] HTTP GET /scalar/ responded 200 in 17.6282 ms
+2025-11-04 03:00:11.915 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 24.6895ms
+2025-11-04 03:00:11.941 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-11-04 03:00:11.942 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-11-04 03:00:11.959 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:00:11.961 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:00:11.963 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 03:00:11.964 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:00:11.968 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 03:00:11.980 +05:30 [INF] Sending file with download name ''.
+2025-11-04 03:00:11.980 +05:30 [INF] Sending file with download name ''.
+2025-11-04 03:00:11.984 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 03:00:11.985 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 03:00:11.987 +05:30 [INF] HTTP GET /scalar/scalar.js responded 304 in 40.1493 ms
+2025-11-04 03:00:11.989 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 37.8557 ms
+2025-11-04 03:00:11.992 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 304 null null 51.1645ms
+2025-11-04 03:00:11.995 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 304 null null 53.399ms
+2025-11-04 03:00:12.234 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 03:00:12.285 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 50.5652ms
+2025-11-04 03:00:12.287 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 03:00:12.301 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 14.0276ms
+2025-11-04 03:01:30.801 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Auth/login - application/json 51
+2025-11-04 03:01:30.808 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:01:30.814 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:01:30.821 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:01:30.832 +05:30 [INF] Route matched with {area = "Api", action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Login(EcommerceCheckOut.MVC.Models.DTOs.LoginRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-11-04 03:01:35.107 +05:30 [ERR] An error occurred using the connection to database 'ecommercedb' on server 'localhost'.
+2025-11-04 03:01:35.225 +05:30 [ERR] An exception occurred while iterating over the results of a query for context type 'EcommerceCheckOut.MVC.Data.AppDbContext'.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure()' to the 'UseMySql' call.
+ ---> MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1283
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 427
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 697
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 702
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 116
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 150
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 1092
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 567
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlRelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure()' to the 'UseMySql' call.
+ ---> MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1283
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 427
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 697
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 702
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 116
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 150
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 1092
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 567
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlRelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+2025-11-04 03:01:35.253 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC) in 4416.3826ms
+2025-11-04 03:01:35.258 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:01:35.260 +05:30 [ERR] HTTP POST /api/Auth/login responded 500 in 4453.6764 ms
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure()' to the 'UseMySql' call.
+ ---> MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1283
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 427
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 697
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 702
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 116
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 150
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 1092
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 567
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlRelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at EcommerceCheckOut.MVC.Controllers.AuthController.Login(LoginRequest request) in C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\Areas\Api\Controllers\AuthController.cs:line 59
+   at lambda_method102(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2025-11-04 03:01:35.335 +05:30 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: An exception has been raised that is likely due to a transient failure. Consider enabling transient error resiliency by adding 'EnableRetryOnFailure()' to the 'UseMySql' call.
+ ---> MySqlConnector.MySqlException (0x80004005): Unable to connect to any of the specified MySQL hosts.
+   at MySqlConnector.Core.ServerSession.OpenTcpSocketAsync(ConnectionSettings cs, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 1283
+   at MySqlConnector.Core.ServerSession.ConnectAsync(ConnectionSettings cs, MySqlConnection connection, Int64 startingTimestamp, ILoadBalancer loadBalancer, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 427
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 697
+   at MySqlConnector.Core.ServerSession.ConnectAndRedirectAsync(ILogger connectionLogger, ILogger poolLogger, IConnectionPoolMetadata pool, ConnectionSettings cs, ILoadBalancer loadBalancer, MySqlConnection connection, Action`4 logMessage, Int64 startingTimestamp, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ServerSession.cs:line 702
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 116
+   at MySqlConnector.Core.ConnectionPool.GetSessionAsync(MySqlConnection connection, Int64 startingTimestamp, Int32 timeoutMilliseconds, Activity activity, IOBehavior ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/Core/ConnectionPool.cs:line 150
+   at MySqlConnector.MySqlConnection.CreateSessionAsync(ConnectionPool pool, Int64 startingTimestamp, Activity activity, Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 1092
+   at MySqlConnector.MySqlConnection.OpenAsync(Nullable`1 ioBehavior, CancellationToken cancellationToken) in /_/src/MySqlConnector/MySqlConnection.cs:line 567
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenInternalAsync(Boolean errorsExpected, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlRelationalConnection.OpenAsync(CancellationToken cancellationToken, Boolean errorsExpected)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Pomelo.EntityFrameworkCore.MySql.Storage.Internal.MySqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync[TSource](IAsyncEnumerable`1 asyncEnumerable, CancellationToken cancellationToken)
+   at EcommerceCheckOut.MVC.Controllers.AuthController.Login(LoginRequest request) in C:\Users\Nuski\Desktop\NVQ 6\NVQ6II\Individual project\ECommerceCheckOut\EcommerceCheckOut.MVC\Areas\Api\Controllers\AuthController.cs:line 59
+   at lambda_method102(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-11-04 03:01:35.393 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Auth/login - 500 null text/plain; charset=utf-8 4592.1843ms
+2025-11-04 03:01:52.806 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Auth/login - application/json 51
+2025-11-04 03:01:52.811 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:01:52.814 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:01:52.818 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:01:52.821 +05:30 [INF] Route matched with {area = "Api", action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Login(EcommerceCheckOut.MVC.Models.DTOs.LoginRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-11-04 03:01:52.938 +05:30 [INF] Executed DbCommand (76ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FullName`, `u`.`PasswordHash`, `u`.`Role`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__request_Email_0
+LIMIT 1
+2025-11-04 03:01:53.123 +05:30 [INF] User logged in: nuski@gmail.com
+2025-11-04 03:01:53.127 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-11-04 03:01:53.131 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC) in 305.7074ms
+2025-11-04 03:01:53.135 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:01:53.137 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 326.4709 ms
+2025-11-04 03:01:53.140 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Auth/login - 200 null application/json; charset=utf-8 333.8738ms
+2025-11-04 03:03:36.913 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Orders - application/json 62
+2025-11-04 03:03:36.958 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:03:37.048 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenSignatureKeyNotFoundException: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'DzGf0PAzAMDwkkkV9mdg6PD37OwPAPDwYBU53woinxc'. , KeyId: 
+'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignature(JsonWebToken jwtToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateSignatureAndIssuerSecurityKey(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2025-11-04 03:03:37.054 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10517: Signature validation failed. The token's kid is missing. Keys tried: 'Microsoft.IdentityModel.Tokens.SymmetricSecurityKey, KeyId: '', InternalId: 'DzGf0PAzAMDwkkkV9mdg6PD37OwPAPDwYBU53woinxc'. , KeyId: 
+'. Number of keys in TokenValidationParameters: '1'. 
+Number of keys in Configuration: '0'. 
+Exceptions caught:
+ '[PII of type 'System.Text.StringBuilder' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.
+token: '[PII of type 'Microsoft.IdentityModel.JsonWebTokens.JsonWebToken' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'. See https://aka.ms/IDX10503 for details.
+2025-11-04 03:03:37.071 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-04 03:03:37.080 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-04 03:03:37.082 +05:30 [INF] HTTP POST /api/Orders responded 401 in 124.7344 ms
+2025-11-04 03:03:37.085 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Orders - 401 0 null 172.458ms
+2025-11-04 03:03:52.440 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 03:03:52.445 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:03:52.449 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:03:52.452 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 03:03:52.461 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:03:52.474 +05:30 [INF] Executed ViewResult - view Index executed in 14.7578ms.
+2025-11-04 03:03:52.477 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 20.7834ms
+2025-11-04 03:03:52.480 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:03:52.481 +05:30 [INF] HTTP GET / responded 200 in 36.3497 ms
+2025-11-04 03:03:52.484 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 43.5428ms
+2025-11-04 03:03:57.994 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products - null null
+2025-11-04 03:03:57.999 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:03:58.005 +05:30 [INF] Executing endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:03:58.008 +05:30 [INF] Route matched with {action = "Index", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:03:58.023 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products
+2025-11-04 03:03:58.026 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products
+2025-11-04 03:03:58.047 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products - null null
+2025-11-04 03:03:58.051 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 03:03:58.053 +05:30 [INF] Route matched with {area = "Api", action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:03:58.072 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-11-04 03:03:58.077 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 03:03:58.081 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 24.0857ms
+2025-11-04 03:03:58.082 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 03:03:58.083 +05:30 [INF] Received HTTP response headers after 53.8782ms - 200
+2025-11-04 03:03:58.085 +05:30 [INF] HTTP GET /api/products responded 200 in 33.2647 ms
+2025-11-04 03:03:58.086 +05:30 [INF] End processing HTTP request after 63.3909ms - 200
+2025-11-04 03:03:58.089 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products - 200 null application/json; charset=utf-8 41.2066ms
+2025-11-04 03:03:58.092 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:03:58.099 +05:30 [INF] Executed ViewResult - view Index executed in 7.6364ms.
+2025-11-04 03:03:58.102 +05:30 [INF] Executed action ProductsController.Index (EcommerceCheckOut.MVC) in 91.3351ms
+2025-11-04 03:03:58.105 +05:30 [INF] Executed endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:03:58.106 +05:30 [INF] HTTP GET /Products responded 200 in 107.4592 ms
+2025-11-04 03:03:58.110 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products - 200 null text/html; charset=utf-8 115.8416ms
+2025-11-04 03:04:04.401 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products/Details/1 - null null
+2025-11-04 03:04:04.407 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:04:04.411 +05:30 [INF] Executing endpoint 'ProductsController.Details (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:04.435 +05:30 [INF] Route matched with {action = "Details", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Details(Int32) on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:04:04.451 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products/1
+2025-11-04 03:04:04.453 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products/1
+2025-11-04 03:04:04.455 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products/1 - null null
+2025-11-04 03:04:04.459 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProduct (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:04.466 +05:30 [INF] Route matched with {area = "Api", action = "GetProduct", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.Product]] GetProduct(Int32) on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:04:04.577 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+WHERE `p`.`Id` = @__p_0
+LIMIT 1
+2025-11-04 03:04:04.581 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.Product'.
+2025-11-04 03:04:04.583 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProduct (EcommerceCheckOut.MVC) in 114.3164ms
+2025-11-04 03:04:04.583 +05:30 [INF] Received HTTP response headers after 128.5155ms - 200
+2025-11-04 03:04:04.585 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProduct (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:04.587 +05:30 [INF] End processing HTTP request after 136.1937ms - 200
+2025-11-04 03:04:04.588 +05:30 [INF] HTTP GET /api/products/1 responded 200 in 129.4800 ms
+2025-11-04 03:04:04.592 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products/1 - 200 null application/json; charset=utf-8 136.5668ms
+2025-11-04 03:04:04.593 +05:30 [INF] Executing ViewResult, running view Details.
+2025-11-04 03:04:04.622 +05:30 [INF] Executed ViewResult - view Details executed in 29.6716ms.
+2025-11-04 03:04:04.625 +05:30 [INF] Executed action ProductsController.Details (EcommerceCheckOut.MVC) in 185.4906ms
+2025-11-04 03:04:04.627 +05:30 [INF] Executed endpoint 'ProductsController.Details (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:04.629 +05:30 [INF] HTTP GET /Products/Details/1 responded 200 in 223.2434 ms
+2025-11-04 03:04:04.632 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products/Details/1 - 200 null text/html; charset=utf-8 231.4523ms
+2025-11-04 03:04:33.654 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Cart - null null
+2025-11-04 03:04:33.659 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:04:33.663 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:33.667 +05:30 [INF] Route matched with {action = "Index", controller = "Cart", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller EcommerceCheckOut.MVC.Controllers.CartController (EcommerceCheckOut.MVC).
+2025-11-04 03:04:33.673 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:04:33.681 +05:30 [INF] Executed ViewResult - view Index executed in 8.3858ms.
+2025-11-04 03:04:33.683 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC) in 10.5818ms
+2025-11-04 03:04:33.685 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:33.687 +05:30 [INF] HTTP GET /Cart responded 200 in 28.4076 ms
+2025-11-04 03:04:33.690 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Cart - 200 null text/html; charset=utf-8 35.8592ms
+2025-11-04 03:04:46.920 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products - null null
+2025-11-04 03:04:46.925 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:04:46.929 +05:30 [INF] Executing endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:46.932 +05:30 [INF] Route matched with {action = "Index", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:04:46.936 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products
+2025-11-04 03:04:46.939 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products
+2025-11-04 03:04:46.941 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products - null null
+2025-11-04 03:04:46.944 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:46.946 +05:30 [INF] Route matched with {area = "Api", action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:04:46.950 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-11-04 03:04:46.954 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 03:04:46.955 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 7.7372ms
+2025-11-04 03:04:46.956 +05:30 [INF] Received HTTP response headers after 15.5235ms - 200
+2025-11-04 03:04:46.958 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:46.959 +05:30 [INF] End processing HTTP request after 22.831ms - 200
+2025-11-04 03:04:46.960 +05:30 [INF] HTTP GET /api/products responded 200 in 16.6350 ms
+2025-11-04 03:04:46.964 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products - 200 null application/json; charset=utf-8 23.2767ms
+2025-11-04 03:04:46.964 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:04:46.970 +05:30 [INF] Executed ViewResult - view Index executed in 6.3537ms.
+2025-11-04 03:04:46.972 +05:30 [INF] Executed action ProductsController.Index (EcommerceCheckOut.MVC) in 36.394ms
+2025-11-04 03:04:46.975 +05:30 [INF] Executed endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:04:46.976 +05:30 [INF] HTTP GET /Products responded 200 in 51.4431 ms
+2025-11-04 03:04:46.979 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products - 200 null text/html; charset=utf-8 59.4904ms
+2025-11-04 03:05:04.236 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Cart - null null
+2025-11-04 03:05:04.241 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:04.245 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:04.247 +05:30 [INF] Route matched with {action = "Index", controller = "Cart", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller EcommerceCheckOut.MVC.Controllers.CartController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:04.251 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:05:04.253 +05:30 [INF] Executed ViewResult - view Index executed in 2.446ms.
+2025-11-04 03:05:04.255 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC) in 4.7171ms
+2025-11-04 03:05:04.258 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:04.260 +05:30 [INF] HTTP GET /Cart responded 200 in 19.3405 ms
+2025-11-04 03:05:04.263 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Cart - 200 null text/html; charset=utf-8 26.6342ms
+2025-11-04 03:05:16.867 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Account/Login - null null
+2025-11-04 03:05:16.872 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:16.878 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AccountController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:16.882 +05:30 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller EcommerceCheckOut.MVC.Controllers.AccountController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:16.886 +05:30 [INF] Executing ViewResult, running view Login.
+2025-11-04 03:05:16.889 +05:30 [INF] Executed ViewResult - view Login executed in 3.0888ms.
+2025-11-04 03:05:16.892 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AccountController.Login (EcommerceCheckOut.MVC) in 5.4874ms
+2025-11-04 03:05:16.894 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AccountController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:16.896 +05:30 [INF] HTTP GET /Account/Login responded 200 in 24.4108 ms
+2025-11-04 03:05:16.901 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Account/Login - 200 null text/html; charset=utf-8 34.3525ms
+2025-11-04 03:05:24.182 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/auth/login - application/json 46
+2025-11-04 03:05:24.186 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:05:24.188 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:24.191 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:24.193 +05:30 [INF] Route matched with {area = "Api", action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Login(EcommerceCheckOut.MVC.Models.DTOs.LoginRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:24.203 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FullName`, `u`.`PasswordHash`, `u`.`Role`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__request_Email_0
+LIMIT 1
+2025-11-04 03:05:24.356 +05:30 [INF] User logged in: nuski@gmail.com
+2025-11-04 03:05:24.359 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-11-04 03:05:24.360 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC) in 165.41ms
+2025-11-04 03:05:24.363 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:24.365 +05:30 [INF] HTTP POST /api/auth/login responded 200 in 178.5359 ms
+2025-11-04 03:05:24.367 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/auth/login - 200 null application/json; charset=utf-8 185.0647ms
+2025-11-04 03:05:24.376 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/ - null null
+2025-11-04 03:05:24.380 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:24.383 +05:30 [INF] Executing endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:24.386 +05:30 [INF] Route matched with {action = "Index", controller = "Home", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller HomeController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:24.390 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:05:24.393 +05:30 [INF] Executed ViewResult - view Index executed in 3.1144ms.
+2025-11-04 03:05:24.396 +05:30 [INF] Executed action HomeController.Index (EcommerceCheckOut.MVC) in 6.1946ms
+2025-11-04 03:05:24.399 +05:30 [INF] Executed endpoint 'HomeController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:24.401 +05:30 [INF] HTTP GET / responded 200 in 21.5569 ms
+2025-11-04 03:05:24.404 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/ - 200 null text/html; charset=utf-8 28.3031ms
+2025-11-04 03:05:26.098 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Products - null null
+2025-11-04 03:05:26.102 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:26.108 +05:30 [INF] Executing endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:26.110 +05:30 [INF] Route matched with {action = "Index", controller = "Products", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:26.114 +05:30 [INF] Start processing HTTP request GET http://localhost:5070/api/products
+2025-11-04 03:05:26.117 +05:30 [INF] Sending HTTP request GET http://localhost:5070/api/products
+2025-11-04 03:05:26.120 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/products - null null
+2025-11-04 03:05:26.124 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:26.125 +05:30 [INF] Route matched with {area = "Api", action = "GetProducts", controller = "Products"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.Product]]] GetProducts() on controller EcommerceCheckOut.MVC.Controllers.ProductsController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:26.129 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+2025-11-04 03:05:26.133 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.Product, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 03:05:26.135 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC) in 7.1823ms
+2025-11-04 03:05:26.135 +05:30 [INF] Received HTTP response headers after 14.9655ms - 200
+2025-11-04 03:05:26.137 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.ProductsController.GetProducts (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:26.139 +05:30 [INF] End processing HTTP request after 24.6756ms - 200
+2025-11-04 03:05:26.141 +05:30 [INF] HTTP GET /api/products responded 200 in 17.1629 ms
+2025-11-04 03:05:26.144 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/products - 200 null application/json; charset=utf-8 24.1917ms
+2025-11-04 03:05:26.145 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:05:26.152 +05:30 [INF] Executed ViewResult - view Index executed in 7.3104ms.
+2025-11-04 03:05:26.154 +05:30 [INF] Executed action ProductsController.Index (EcommerceCheckOut.MVC) in 40.3019ms
+2025-11-04 03:05:26.156 +05:30 [INF] Executed endpoint 'ProductsController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:26.158 +05:30 [INF] HTTP GET /Products responded 200 in 56.0147 ms
+2025-11-04 03:05:26.162 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Products - 200 null text/html; charset=utf-8 64.0035ms
+2025-11-04 03:05:29.409 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Cart - null null
+2025-11-04 03:05:29.415 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:29.419 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:29.422 +05:30 [INF] Route matched with {action = "Index", controller = "Cart", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller EcommerceCheckOut.MVC.Controllers.CartController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:29.426 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:05:29.428 +05:30 [INF] Executed ViewResult - view Index executed in 2.247ms.
+2025-11-04 03:05:29.431 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC) in 4.6687ms
+2025-11-04 03:05:29.433 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.CartController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:29.435 +05:30 [INF] HTTP GET /Cart responded 200 in 19.9564 ms
+2025-11-04 03:05:29.438 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Cart - 200 null text/html; charset=utf-8 28.5048ms
+2025-11-04 03:05:33.804 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/orders - application/json 40
+2025-11-04 03:05:33.810 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:05:33.831 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:33.835 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:33.841 +05:30 [INF] Route matched with {area = "Api", action = "CreateOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]] CreateOrder(EcommerceCheckOut.MVC.Models.DTOs.CreateOrderRequest) on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:34.290 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+WHERE `p`.`Id` = @__p_0
+LIMIT 1
+2025-11-04 03:05:34.495 +05:30 [INF] Executed DbCommand (21ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = DateTime), @p2='?' (Size = 255), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = Int32), @p6='?' (DbType = Decimal), @p7='?' (DbType = Int32), @p9='?' (DbType = Int32), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Orders` (`CompletedAt`, `CreatedAt`, `OrderNumber`, `PayPalOrderId`, `PaymentStatus`, `Status`, `TotalAmount`, `UserId`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+SELECT `Id`
+FROM `Orders`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+UPDATE `Products` SET `Stock` = @p8
+WHERE `Id` = @p9;
+SELECT ROW_COUNT();
+2025-11-04 03:05:34.522 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (DbType = Decimal), @p14='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `OrderItems` (`OrderId`, `ProductId`, `Quantity`, `TotalPrice`, `UnitPrice`)
+VALUES (@p10, @p11, @p12, @p13, @p14);
+SELECT `Id`
+FROM `OrderItems`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-11-04 03:05:34.553 +05:30 [INF] Published message to queue order-processing: {"Id":35,"OrderNumber":"ORD-20251103-a676310","UserId":1,"TotalAmount":999.99,"Status":"Pending","CreatedAt":"2025-11-03T21:35:34.2886164Z"}
+2025-11-04 03:05:34.564 +05:30 [INF] Order created: ORD-20251103-a676310
+2025-11-04 03:05:34.590 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`OrderId`, `o`.`ProductId`, `o`.`Quantity`, `o`.`TotalPrice`, `o`.`UnitPrice`
+FROM `OrderItems` AS `o`
+WHERE `o`.`OrderId` = @__p_0
+2025-11-04 03:05:34.599 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.OrderResponse'.
+2025-11-04 03:05:34.607 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC) in 759.3283ms
+2025-11-04 03:05:34.610 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:34.612 +05:30 [INF] HTTP POST /api/orders responded 201 in 802.0996 ms
+2025-11-04 03:05:34.615 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/orders - 201 null application/json; charset=utf-8 811.0833ms
+2025-11-04 03:05:34.626 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Checkout?orderId=35 - null null
+2025-11-04 03:05:34.631 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:34.635 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.CheckoutController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:34.639 +05:30 [INF] Route matched with {action = "Index", controller = "Checkout", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(Int32) on controller EcommerceCheckOut.MVC.Controllers.CheckoutController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:34.654 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:05:34.666 +05:30 [INF] Executed ViewResult - view Index executed in 12.9758ms.
+2025-11-04 03:05:34.669 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.CheckoutController.Index (EcommerceCheckOut.MVC) in 25.4412ms
+2025-11-04 03:05:34.671 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.CheckoutController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:34.674 +05:30 [INF] HTTP GET /Checkout responded 200 in 42.9109 ms
+2025-11-04 03:05:34.678 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Checkout?orderId=35 - 200 null text/html; charset=utf-8 52.0937ms
+2025-11-04 03:05:34.748 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/orders/35 - application/json null
+2025-11-04 03:05:34.754 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:34.757 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:34.769 +05:30 [INF] Route matched with {area = "Api", action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]] GetOrder(Int32) on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:34.946 +05:30 [INF] Executed DbCommand (30ms) [Parameters=[@__orderId_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o1`.`Id`, `o1`.`CompletedAt`, `o1`.`CreatedAt`, `o1`.`OrderNumber`, `o1`.`PayPalOrderId`, `o1`.`PaymentStatus`, `o1`.`Status`, `o1`.`TotalAmount`, `o1`.`UserId`, `s`.`Id`, `s`.`OrderId`, `s`.`ProductId`, `s`.`Quantity`, `s`.`TotalPrice`, `s`.`UnitPrice`, `s`.`Id0`, `s`.`CreatedAt`, `s`.`Description`, `s`.`ImageUrl`, `s`.`Name`, `s`.`Price`, `s`.`Stock`
+FROM (
+    SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`
+    FROM `Orders` AS `o`
+    WHERE (`o`.`Id` = @__orderId_0) AND (`o`.`UserId` = @__userId_1)
+    LIMIT 1
+) AS `o1`
+LEFT JOIN (
+    SELECT `o0`.`Id`, `o0`.`OrderId`, `o0`.`ProductId`, `o0`.`Quantity`, `o0`.`TotalPrice`, `o0`.`UnitPrice`, `p`.`Id` AS `Id0`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+    FROM `OrderItems` AS `o0`
+    INNER JOIN `Products` AS `p` ON `o0`.`ProductId` = `p`.`Id`
+) AS `s` ON `o1`.`Id` = `s`.`OrderId`
+ORDER BY `o1`.`Id`, `s`.`Id`
+2025-11-04 03:05:34.958 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.OrderResponse'.
+2025-11-04 03:05:34.961 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrder (EcommerceCheckOut.MVC) in 184.7052ms
+2025-11-04 03:05:34.963 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:34.966 +05:30 [INF] HTTP GET /api/orders/35 responded 200 in 214.3374 ms
+2025-11-04 03:05:34.968 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/orders/35 - 200 null application/json; charset=utf-8 220.2276ms
+2025-11-04 03:05:34.973 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/payment/create/35 - application/json 0
+2025-11-04 03:05:34.976 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:05:34.978 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:05:34.982 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CreatePayment (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:34.988 +05:30 [INF] Route matched with {area = "Api", action = "CreatePayment", controller = "Payment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CreatePayment(Int32) on controller EcommerceCheckOut.MVC.Controllers.PaymentController (EcommerceCheckOut.MVC).
+2025-11-04 03:05:35.250 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__orderId_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`
+FROM `Orders` AS `o`
+WHERE (`o`.`Id` = @__orderId_0) AND (`o`.`UserId` = @__userId_1)
+LIMIT 1
+2025-11-04 03:05:38.856 +05:30 [INF] PayPal order created: 8T238344W0210070V
+2025-11-04 03:05:38.866 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 4000), @p1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET AUTOCOMMIT = 1;
+UPDATE `Orders` SET `PayPalOrderId` = @p0, `Status` = @p1
+WHERE `Id` = @p2;
+SELECT ROW_COUNT();
+2025-11-04 03:05:38.870 +05:30 [INF] Payment created for order ORD-20251103-a676310
+2025-11-04 03:05:38.872 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType1`3[[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-04 03:05:38.876 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.PaymentController.CreatePayment (EcommerceCheckOut.MVC) in 3880.9232ms
+2025-11-04 03:05:38.878 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CreatePayment (EcommerceCheckOut.MVC)'
+2025-11-04 03:05:38.880 +05:30 [INF] HTTP POST /api/payment/create/35 responded 200 in 3903.2272 ms
+2025-11-04 03:05:38.882 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/payment/create/35 - 200 null application/json; charset=utf-8 3908.846ms
+2025-11-04 03:07:37.078 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/Payment/success?token=8T238344W0210070V&PayerID=723GULFS6JPEW - null null
+2025-11-04 03:07:37.099 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:07:37.110 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.Success (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:37.124 +05:30 [INF] Route matched with {area = "Api", action = "Success", controller = "Payment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Success(System.String) on controller EcommerceCheckOut.MVC.Controllers.PaymentController (EcommerceCheckOut.MVC).
+2025-11-04 03:07:37.186 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__token_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`
+FROM `Orders` AS `o`
+WHERE `o`.`PayPalOrderId` = @__token_0
+LIMIT 1
+2025-11-04 03:07:37.197 +05:30 [INF] Executing RedirectResult, redirecting to /Checkout?orderId=35&autoCapture=true.
+2025-11-04 03:07:37.199 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.PaymentController.Success (EcommerceCheckOut.MVC) in 69.2849ms
+2025-11-04 03:07:37.201 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.Success (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:37.202 +05:30 [INF] HTTP GET /api/Payment/success responded 302 in 111.8497 ms
+2025-11-04 03:07:37.208 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/Payment/success?token=8T238344W0210070V&PayerID=723GULFS6JPEW - 302 0 null 130.5386ms
+2025-11-04 03:07:37.217 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/Checkout?orderId=35&autoCapture=true - null null
+2025-11-04 03:07:37.223 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:07:37.228 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.CheckoutController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:37.235 +05:30 [INF] Route matched with {action = "Index", controller = "Checkout", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index(Int32) on controller EcommerceCheckOut.MVC.Controllers.CheckoutController (EcommerceCheckOut.MVC).
+2025-11-04 03:07:37.241 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:07:37.245 +05:30 [INF] Executed ViewResult - view Index executed in 4.1768ms.
+2025-11-04 03:07:37.247 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.CheckoutController.Index (EcommerceCheckOut.MVC) in 7.5229ms
+2025-11-04 03:07:37.249 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.CheckoutController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:37.250 +05:30 [INF] HTTP GET /Checkout responded 200 in 27.5538 ms
+2025-11-04 03:07:37.259 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/Checkout?orderId=35&autoCapture=true - 200 null text/html; charset=utf-8 42.1167ms
+2025-11-04 03:07:37.426 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/payment/capture/35 - application/json 0
+2025-11-04 03:07:37.432 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:07:37.435 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:07:37.439 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CapturePayment (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:37.444 +05:30 [INF] Route matched with {area = "Api", action = "CapturePayment", controller = "Payment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult] CapturePayment(Int32) on controller EcommerceCheckOut.MVC.Controllers.PaymentController (EcommerceCheckOut.MVC).
+2025-11-04 03:07:37.452 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__orderId_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`
+FROM `Orders` AS `o`
+WHERE (`o`.`Id` = @__orderId_0) AND (`o`.`UserId` = @__userId_1)
+LIMIT 1
+2025-11-04 03:07:42.774 +05:30 [INF] PayPal order captured: 8T238344W0210070V, Status: COMPLETED
+2025-11-04 03:07:42.786 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?' (DbType = DateTime), @p1='?' (Size = 4000), @p2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET AUTOCOMMIT = 1;
+UPDATE `Orders` SET `CompletedAt` = @p0, `PaymentStatus` = @p1, `Status` = @p2
+WHERE `Id` = @p3;
+SELECT ROW_COUNT();
+2025-11-04 03:07:42.796 +05:30 [INF] Published message to queue order-status-updates: {"Id":35,"OrderNumber":"ORD-20251103-a676310","Status":"PaymentCompleted","UpdatedAt":"2025-11-03T21:37:42.792121Z"}
+2025-11-04 03:07:42.799 +05:30 [INF] Payment captured for order ORD-20251103-a676310
+2025-11-04 03:07:42.801 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType3`2[[System.String, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2025-11-04 03:07:42.804 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.PaymentController.CapturePayment (EcommerceCheckOut.MVC) in 5356.6744ms
+2025-11-04 03:07:42.806 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.PaymentController.CapturePayment (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:42.808 +05:30 [INF] HTTP POST /api/payment/capture/35 responded 200 in 5376.4515 ms
+2025-11-04 03:07:42.811 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/payment/capture/35 - 200 null application/json; charset=utf-8 5384.913ms
+2025-11-04 03:07:42.817 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/orders/35 - application/json null
+2025-11-04 03:07:42.821 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:07:42.824 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:42.825 +05:30 [INF] Route matched with {area = "Api", action = "GetOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]] GetOrder(Int32) on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-11-04 03:07:42.854 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@__orderId_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o1`.`Id`, `o1`.`CompletedAt`, `o1`.`CreatedAt`, `o1`.`OrderNumber`, `o1`.`PayPalOrderId`, `o1`.`PaymentStatus`, `o1`.`Status`, `o1`.`TotalAmount`, `o1`.`UserId`, `s`.`Id`, `s`.`OrderId`, `s`.`ProductId`, `s`.`Quantity`, `s`.`TotalPrice`, `s`.`UnitPrice`, `s`.`Id0`, `s`.`CreatedAt`, `s`.`Description`, `s`.`ImageUrl`, `s`.`Name`, `s`.`Price`, `s`.`Stock`
+FROM (
+    SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`
+    FROM `Orders` AS `o`
+    WHERE (`o`.`Id` = @__orderId_0) AND (`o`.`UserId` = @__userId_1)
+    LIMIT 1
+) AS `o1`
+LEFT JOIN (
+    SELECT `o0`.`Id`, `o0`.`OrderId`, `o0`.`ProductId`, `o0`.`Quantity`, `o0`.`TotalPrice`, `o0`.`UnitPrice`, `p`.`Id` AS `Id0`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+    FROM `OrderItems` AS `o0`
+    INNER JOIN `Products` AS `p` ON `o0`.`ProductId` = `p`.`Id`
+) AS `s` ON `o1`.`Id` = `s`.`OrderId`
+ORDER BY `o1`.`Id`, `s`.`Id`
+2025-11-04 03:07:42.860 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.OrderResponse'.
+2025-11-04 03:07:42.861 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrder (EcommerceCheckOut.MVC) in 33.7189ms
+2025-11-04 03:07:42.863 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:07:42.865 +05:30 [INF] HTTP GET /api/orders/35 responded 200 in 44.4099 ms
+2025-11-04 03:07:42.867 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/orders/35 - 200 null application/json; charset=utf-8 50.0104ms
+2025-11-04 03:08:02.789 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/MyOrders - null null
+2025-11-04 03:08:02.794 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:08:02.797 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.MyOrdersController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:08:02.801 +05:30 [INF] Route matched with {action = "Index", controller = "MyOrders", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller EcommerceCheckOut.MVC.Controllers.MyOrdersController (EcommerceCheckOut.MVC).
+2025-11-04 03:08:02.806 +05:30 [INF] Executing ViewResult, running view Index.
+2025-11-04 03:08:02.815 +05:30 [INF] Executed ViewResult - view Index executed in 9.9547ms.
+2025-11-04 03:08:02.818 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.MyOrdersController.Index (EcommerceCheckOut.MVC) in 12.9756ms
+2025-11-04 03:08:02.819 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.MyOrdersController.Index (EcommerceCheckOut.MVC)'
+2025-11-04 03:08:02.821 +05:30 [INF] HTTP GET /MyOrders responded 200 in 27.0163 ms
+2025-11-04 03:08:02.823 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/MyOrders - 200 null text/html; charset=utf-8 33.6175ms
+2025-11-04 03:08:02.872 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/api/orders - application/json null
+2025-11-04 03:08:02.878 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:08:02.884 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC)'
+2025-11-04 03:08:02.894 +05:30 [INF] Route matched with {area = "Api", action = "GetOrders", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]]] GetOrders() on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-11-04 03:08:03.012 +05:30 [INF] Executed DbCommand (44ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`CompletedAt`, `o`.`CreatedAt`, `o`.`OrderNumber`, `o`.`PayPalOrderId`, `o`.`PaymentStatus`, `o`.`Status`, `o`.`TotalAmount`, `o`.`UserId`, `s`.`Id`, `s`.`OrderId`, `s`.`ProductId`, `s`.`Quantity`, `s`.`TotalPrice`, `s`.`UnitPrice`, `s`.`Id0`, `s`.`CreatedAt`, `s`.`Description`, `s`.`ImageUrl`, `s`.`Name`, `s`.`Price`, `s`.`Stock`
+FROM `Orders` AS `o`
+LEFT JOIN (
+    SELECT `o0`.`Id`, `o0`.`OrderId`, `o0`.`ProductId`, `o0`.`Quantity`, `o0`.`TotalPrice`, `o0`.`UnitPrice`, `p`.`Id` AS `Id0`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+    FROM `OrderItems` AS `o0`
+    INNER JOIN `Products` AS `p` ON `o0`.`ProductId` = `p`.`Id`
+) AS `s` ON `o`.`Id` = `s`.`OrderId`
+WHERE `o`.`UserId` = @__userId_0
+ORDER BY `o`.`CreatedAt` DESC, `o`.`Id`, `s`.`Id`
+2025-11-04 03:08:03.056 +05:30 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse, EcommerceCheckOut.MVC, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2025-11-04 03:08:03.065 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC) in 168.0049ms
+2025-11-04 03:08:03.071 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.GetOrders (EcommerceCheckOut.MVC)'
+2025-11-04 03:08:03.075 +05:30 [INF] HTTP GET /api/orders responded 200 in 197.7480 ms
+2025-11-04 03:08:03.076 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/api/orders - 200 null application/json; charset=utf-8 204.1715ms
+2025-11-04 03:09:34.363 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar - null null
+2025-11-04 03:09:34.368 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:09:34.373 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:09:34.376 +05:30 [INF] Executing RedirectResult, redirecting to scalar/.
+2025-11-04 03:09:34.378 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:09:34.380 +05:30 [INF] HTTP GET /scalar responded 302 in 12.1248 ms
+2025-11-04 03:09:34.384 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar - 302 0 null 21.2959ms
+2025-11-04 03:09:34.390 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/ - null null
+2025-11-04 03:09:34.396 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:09:34.400 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:09:34.404 +05:30 [INF] Write content with HTTP Response ContentType of text/html
+2025-11-04 03:09:34.407 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/{documentName?}'
+2025-11-04 03:09:34.408 +05:30 [INF] HTTP GET /scalar/ responded 200 in 12.9892 ms
+2025-11-04 03:09:34.412 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/ - 200 618 text/html 21.2692ms
+2025-11-04 03:09:34.428 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - null null
+2025-11-04 03:09:34.429 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - null null
+2025-11-04 03:09:34.436 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:09:34.438 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:09:34.441 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 03:09:34.442 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:09:34.447 +05:30 [INF] Sending file with download name ''.
+2025-11-04 03:09:34.453 +05:30 [INF] Executing endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 03:09:34.462 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.js'
+2025-11-04 03:09:34.469 +05:30 [INF] HTTP GET /scalar/scalar.js responded 304 in 36.0216 ms
+2025-11-04 03:09:34.467 +05:30 [INF] Sending file with download name ''.
+2025-11-04 03:09:34.474 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.js - 304 null null 46.4502ms
+2025-11-04 03:09:34.477 +05:30 [INF] Executed endpoint 'HTTP: GET /scalar/scalar.aspnetcore.js'
+2025-11-04 03:09:34.505 +05:30 [INF] HTTP GET /scalar/scalar.aspnetcore.js responded 304 in 66.9551 ms
+2025-11-04 03:09:34.516 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/scalar/scalar.aspnetcore.js - 304 null null 86.7741ms
+2025-11-04 03:09:34.687 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 03:09:34.705 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 18.5398ms
+2025-11-04 03:09:34.706 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5070/openapi/v1.json - null null
+2025-11-04 03:09:34.720 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5070/openapi/v1.json - 200 null application/json;charset=utf-8 13.7955ms
+2025-11-04 03:13:40.662 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Auth/login - application/json 51
+2025-11-04 03:13:40.674 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:13:40.680 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:13:40.686 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:13:40.689 +05:30 [INF] Route matched with {area = "Api", action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.LoginResponse]] Login(EcommerceCheckOut.MVC.Models.DTOs.LoginRequest) on controller EcommerceCheckOut.MVC.Controllers.AuthController (EcommerceCheckOut.MVC).
+2025-11-04 03:13:40.832 +05:30 [INF] Executed DbCommand (44ms) [Parameters=[@__request_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT `u`.`Id`, `u`.`CreatedAt`, `u`.`Email`, `u`.`FullName`, `u`.`PasswordHash`, `u`.`Role`
+FROM `Users` AS `u`
+WHERE `u`.`Email` = @__request_Email_0
+LIMIT 1
+2025-11-04 03:13:40.999 +05:30 [INF] User logged in: nuski@gmail.com
+2025-11-04 03:13:41.003 +05:30 [INF] Executing ObjectResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.LoginResponse'.
+2025-11-04 03:13:41.009 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC) in 317.0513ms
+2025-11-04 03:13:41.013 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.AuthController.Login (EcommerceCheckOut.MVC)'
+2025-11-04 03:13:41.015 +05:30 [INF] HTTP POST /api/Auth/login responded 200 in 342.0917 ms
+2025-11-04 03:13:41.020 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Auth/login - 200 null application/json; charset=utf-8 357.5358ms
+2025-11-04 03:14:12.150 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Orders - application/json 62
+2025-11-04 03:14:12.156 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:14:12.164 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:14:12.168 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:14:12.170 +05:30 [INF] Route matched with {area = "Api", action = "CreateOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]] CreateOrder(EcommerceCheckOut.MVC.Models.DTOs.CreateOrderRequest) on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-11-04 03:14:12.217 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+WHERE `p`.`Id` = @__p_0
+LIMIT 1
+2025-11-04 03:14:12.258 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = DateTime), @p2='?' (Size = 255), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = Int32), @p6='?' (DbType = Decimal), @p7='?' (DbType = Int32), @p9='?' (DbType = Int32), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Orders` (`CompletedAt`, `CreatedAt`, `OrderNumber`, `PayPalOrderId`, `PaymentStatus`, `Status`, `TotalAmount`, `UserId`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+SELECT `Id`
+FROM `Orders`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+UPDATE `Products` SET `Stock` = @p8
+WHERE `Id` = @p9;
+SELECT ROW_COUNT();
+2025-11-04 03:14:12.264 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (DbType = Decimal), @p14='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `OrderItems` (`OrderId`, `ProductId`, `Quantity`, `TotalPrice`, `UnitPrice`)
+VALUES (@p10, @p11, @p12, @p13, @p14);
+SELECT `Id`
+FROM `OrderItems`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-11-04 03:14:12.274 +05:30 [INF] Published message to queue order-processing: {"Id":36,"OrderNumber":"ORD-20251103-35f1361","UserId":1,"TotalAmount":999.99,"Status":"Pending","CreatedAt":"2025-11-03T21:44:12.2053291Z"}
+2025-11-04 03:14:12.281 +05:30 [INF] Order created: ORD-20251103-35f1361
+2025-11-04 03:14:12.285 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`OrderId`, `o`.`ProductId`, `o`.`Quantity`, `o`.`TotalPrice`, `o`.`UnitPrice`
+FROM `OrderItems` AS `o`
+WHERE `o`.`OrderId` = @__p_0
+2025-11-04 03:14:12.289 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.OrderResponse'.
+2025-11-04 03:14:12.295 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC) in 122.1886ms
+2025-11-04 03:14:12.298 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:14:12.299 +05:30 [INF] HTTP POST /api/Orders responded 201 in 144.3138 ms
+2025-11-04 03:14:12.303 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Orders - 201 null application/json; charset=utf-8 152.3336ms
+2025-11-04 03:14:22.834 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Orders - application/json 62
+2025-11-04 03:14:22.839 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:14:22.841 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2025-11-04 03:14:22.845 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2025-11-04 03:14:22.847 +05:30 [INF] HTTP POST /api/Orders responded 401 in 7.9150 ms
+2025-11-04 03:14:22.850 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Orders - 401 0 null 16.5375ms
+2025-11-04 03:14:29.904 +05:30 [INF] Request starting HTTP/1.1 POST http://localhost:5070/api/Orders - application/json 62
+2025-11-04 03:14:29.910 +05:30 [INF] CORS policy execution successful.
+2025-11-04 03:14:29.912 +05:30 [WRN] Error unprotecting the session cookie.
+System.Security.Cryptography.CryptographicException: The payload was invalid. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+   at Microsoft.AspNetCore.DataProtection.Cng.CbcAuthenticatedEncryptor.DecryptImpl(Byte* pbCiphertext, UInt32 cbCiphertext, Byte* pbAdditionalAuthenticatedData, UInt32 cbAdditionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.Cng.Internal.CngAuthenticatedEncryptorBase.Decrypt(ArraySegment`1 ciphertext, ArraySegment`1 additionalAuthenticatedData)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.UnprotectCore(Byte[] protectedData, Boolean allowOperationsOnRevokedKeys, UnprotectStatus& status)
+   at Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingBasedDataProtector.Unprotect(Byte[] protectedData)
+   at Microsoft.AspNetCore.Session.CookieProtection.Unprotect(IDataProtector protector, String protectedText, ILogger logger)
+2025-11-04 03:14:29.915 +05:30 [INF] Executing endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:14:29.916 +05:30 [INF] Route matched with {area = "Api", action = "CreateOrder", controller = "Orders"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[EcommerceCheckOut.MVC.Models.DTOs.OrderResponse]] CreateOrder(EcommerceCheckOut.MVC.Models.DTOs.CreateOrderRequest) on controller EcommerceCheckOut.MVC.Controllers.OrdersController (EcommerceCheckOut.MVC).
+2025-11-04 03:14:29.930 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `p`.`Id`, `p`.`CreatedAt`, `p`.`Description`, `p`.`ImageUrl`, `p`.`Name`, `p`.`Price`, `p`.`Stock`
+FROM `Products` AS `p`
+WHERE `p`.`Id` = @__p_0
+LIMIT 1
+2025-11-04 03:14:29.938 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = DateTime), @p1='?' (DbType = DateTime), @p2='?' (Size = 255), @p3='?' (Size = 4000), @p4='?' (Size = 4000), @p5='?' (DbType = Int32), @p6='?' (DbType = Decimal), @p7='?' (DbType = Int32), @p9='?' (DbType = Int32), @p8='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `Orders` (`CompletedAt`, `CreatedAt`, `OrderNumber`, `PayPalOrderId`, `PaymentStatus`, `Status`, `TotalAmount`, `UserId`)
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+SELECT `Id`
+FROM `Orders`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+
+UPDATE `Products` SET `Stock` = @p8
+WHERE `Id` = @p9;
+SELECT ROW_COUNT();
+2025-11-04 03:14:29.960 +05:30 [INF] Executed DbCommand (15ms) [Parameters=[@p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (DbType = Decimal), @p14='?' (DbType = Decimal)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO `OrderItems` (`OrderId`, `ProductId`, `Quantity`, `TotalPrice`, `UnitPrice`)
+VALUES (@p10, @p11, @p12, @p13, @p14);
+SELECT `Id`
+FROM `OrderItems`
+WHERE ROW_COUNT() = 1 AND `Id` = LAST_INSERT_ID();
+2025-11-04 03:14:29.966 +05:30 [INF] Published message to queue order-processing: {"Id":37,"OrderNumber":"ORD-20251103-ccf34ee","UserId":1,"TotalAmount":999.99,"Status":"Pending","CreatedAt":"2025-11-03T21:44:29.9288071Z"}
+2025-11-04 03:14:29.972 +05:30 [INF] Order created: ORD-20251103-ccf34ee
+2025-11-04 03:14:29.977 +05:30 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT `o`.`Id`, `o`.`OrderId`, `o`.`ProductId`, `o`.`Quantity`, `o`.`TotalPrice`, `o`.`UnitPrice`
+FROM `OrderItems` AS `o`
+WHERE `o`.`OrderId` = @__p_0
+2025-11-04 03:14:29.981 +05:30 [INF] Executing CreatedAtActionResult, writing value of type 'EcommerceCheckOut.MVC.Models.DTOs.OrderResponse'.
+2025-11-04 03:14:29.983 +05:30 [INF] Executed action EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC) in 64.7388ms
+2025-11-04 03:14:29.985 +05:30 [INF] Executed endpoint 'EcommerceCheckOut.MVC.Controllers.OrdersController.CreateOrder (EcommerceCheckOut.MVC)'
+2025-11-04 03:14:29.986 +05:30 [INF] HTTP POST /api/Orders responded 201 in 76.0590 ms
+2025-11-04 03:14:29.988 +05:30 [INF] Request finished HTTP/1.1 POST http://localhost:5070/api/Orders - 201 null application/json; charset=utf-8 84.5465ms
+2025-11-04 03:33:14.088 +05:30 [INF] Application is shutting down...
